@@ -29,13 +29,13 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Stochastic block models and their likelihoods](#1-stochastic-block-models-and-their-likelihoods) | 3 | 0 | 0 | 0 | 3 |
+| [1. Stochastic block models and their likelihoods](#1-stochastic-block-models-and-their-likelihoods) | 3 | 0 | 1 | 0 | 2 |
 | [2. Bayesian inference and description length of stochastic block models](#2-bayesian-inference-and-description-length-of-stochastic-block-models) | 7 | 0 | 0 | 0 | 7 |
 | [3. Algorithms of stochastic block model inference](#3-algorithms-of-stochastic-block-model-inference) | 3 | 0 | 0 | 0 | 3 |
 | [4. Generation of networks with given degrees and block structure](#4-generation-of-networks-with-given-degrees-and-block-structure) | 3 | 0 | 0 | 0 | 3 |
 | [5. Quality of fit of stochastic block models](#5-quality-of-fit-of-stochastic-block-models) | 2 | 0 | 0 | 0 | 2 |
 | [6. Connectivity of communities](#6-connectivity-of-communities) | 5 | 0 | 0 | 0 | 5 |
-| **All** | **23** | **0** | **0** | **0** | **23** |
+| **All** | **23** | **0** | **1** | **0** | **22** |
 
 <!-- END catalog:summary -->
 
@@ -56,7 +56,7 @@ The starred papers (★) are a shorter route through the field.
 
 - [ ] Holland, Laskey, Leinhardt (1983), [Stochastic blockmodels: First steps](https://doi.org/10.1016/0378-8733(83)90021-7)
 - [ ] ★ Karrer, Newman (2011), [Stochastic blockmodels and community structure in networks](https://doi.org/10.1103/PhysRevE.83.016107)
-- [ ] ★ Peixoto (2012), [Entropy of stochastic blockmodel ensembles](https://doi.org/10.1103/PhysRevE.85.056122)
+- [ ] ★ Peixoto (2012), [Entropy of stochastic blockmodel ensembles](https://doi.org/10.1103/PhysRevE.85.056122), in progress
 
 ### 2. Bayesian inference and description length of stochastic block models
 
