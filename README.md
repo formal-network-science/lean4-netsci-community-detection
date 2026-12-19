@@ -7,7 +7,7 @@ network, by the stochastic block model and its variants, by the optimization of 
 modularity, and by spectral and other methods, with the limits of each and the algorithms that reach
 them.
 
-This repository is a hub of inference in the collection rooted at
+This repository is a hub of methods in the collection rooted at
 [lean4-netsci](https://github.com/formal-network-science/lean4-netsci). It holds the library
 [`NetSciCommunityDetection`](NetSciCommunityDetection), for what two or more of its papers share and
 the root library does not hold. It has no modules yet; its
