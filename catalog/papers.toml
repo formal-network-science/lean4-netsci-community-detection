@@ -766,7 +766,7 @@ root = "Sbm"
 paper = "Karrer2011"
 repo = "lean4-sbm"
 status = "formalized"
-commit = "381e4ac33ab2750f13ed60a33fac21a999cf8230"
+commit = "39db16a25046b7e99b169f634fafc4ed3b83b70c"
 starred = true
 
 [[paper]]
