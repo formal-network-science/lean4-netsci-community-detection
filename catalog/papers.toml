@@ -4,10 +4,7 @@
 # communities, the stochastic block model and its inference, the comparison and evaluation of
 # partitions and their consensus, and the connectivity of the communities found.
 #
-# The papers on the stochastic block model of graph-tool (Peixoto's framework, the models it builds
-# on and the tests of its fit), with those on the connectivity of the communities it finds, share
-# the repository lean4-sbm (`repo`), with the root Sbm, and each has a name of its own (`paper`):
-# lean4-netsci's docs/CONVENTIONS.md, Sections 2 and 3.
+# Each paper has a repository of its own (lean4-netsci's docs/CONVENTIONS.md, Section 2).
 #
 # The citations were checked against Crossref, DataCite, arXiv and the publishers' pages. Each
 # formalization records the exact citation of its paper in its Phase 0, and corrects the entry
@@ -25,12 +22,11 @@
 #               synthesis of a field or a problem: its results, methods and open questions)
 #   root        the Lean package, the root of its code and, by default, the paper's name: the
 #               method's name, otherwise first author and year (lean4-netsci's
-#               docs/CONVENTIONS.md, Section 2); for papers that share a repository, the topic's
+#               docs/CONVENTIONS.md, Section 2)
 #   paper       optional: the paper's name, when it is not the root (CONVENTIONS, Section 2)
 #   status      "todo", "partial" (some results are formalized elsewhere: see covered_by),
 #               "in-progress" (its repository exists), or "formalized"
-#   repo        only when the repository is not named lean4-<id>, as for papers on one topic that
-#               share a repository (CONVENTIONS, Section 3)
+#   repo        only when the repository is not named lean4-<id>
 #   commit      for a formalized paper: the commit that other repositories require
 #   uses        other hubs whose library its formalization requires, besides this one
 #   builds_on   ids of papers, of any hub's catalog, whose results its proofs use. Only what is known

@@ -48,10 +48,8 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 ## The papers
 
-Each paper is in the family of its question. The papers on the stochastic block model of graph-tool,
-with those on the connectivity of the communities it finds, share the repository
-[lean4-sbm](https://github.com/formal-network-science/lean4-sbm), with the root `Sbm` and a name of
-its own for each paper (the conventions, Sections 2 and 3). The generators built on the model are in
+Each paper is in the family of its question, and has a repository of its own. The generators built
+on the stochastic block model are in
 [lean4-netsci-network-generation](https://github.com/formal-network-science/lean4-netsci-network-generation),
 and its statistical theory (detectability thresholds, consistency, rates of recovery) is in
 [lean4-netsci-statistics](https://github.com/formal-network-science/lean4-netsci-statistics).
@@ -179,13 +177,9 @@ formalization starts:
 
 ```sh
 python3 scripts/status.py next              # the open papers, by priority
-python3 scripts/new_paper.py <id>           # creates ../papers/community-detection/lean4-<id>, or the entry's repo
+python3 scripts/new_paper.py <id>           # creates ../papers/community-detection/lean4-<id>
 cd ../papers/community-detection/lean4-<id> && claude  # then: /formalize-math-paper <the paper's link>
 ```
-
-The papers on the stochastic block model share lean4-sbm: the first of them to start creates it, in
-`papers/community-detection/lean4-sbm`, and the others join it by hand, as the conventions, Section
-3, say.
 
 ## Building
 
