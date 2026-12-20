@@ -762,11 +762,9 @@ year = "2011"
 title = "Stochastic blockmodels and community structure in networks"
 url = "https://doi.org/10.1103/PhysRevE.83.016107"
 kind = "theory+method"
-root = "Sbm"
-paper = "Karrer2011"
-repo = "lean4-sbm"
+root = "Karrer2011"
 status = "formalized"
-commit = "39db16a25046b7e99b169f634fafc4ed3b83b70c"
+commit = "12a048beeec097d07d2d4c0ccf66a71f2683ebea"
 starred = true
 
 [[paper]]

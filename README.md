@@ -135,7 +135,7 @@ The starred papers (★) are a shorter route through the field.
 ### 9. Block models, degree correction and graph ensembles
 
 - [ ] ★ Holland, Laskey, Leinhardt (1983), [Stochastic blockmodels: First steps](https://doi.org/10.1016/0378-8733(83)90021-7)
-- [x] ★ Karrer, Newman (2011), [Stochastic blockmodels and community structure in networks](https://doi.org/10.1103/PhysRevE.83.016107): [lean4-sbm](https://github.com/formal-network-science/lean4-sbm)
+- [x] ★ Karrer, Newman (2011), [Stochastic blockmodels and community structure in networks](https://doi.org/10.1103/PhysRevE.83.016107): [lean4-karrer2011](https://github.com/formal-network-science/lean4-karrer2011)
 - [ ] Peixoto (2012), [Entropy of stochastic blockmodel ensembles](https://doi.org/10.1103/PhysRevE.85.056122), in progress
 - [ ] Peixoto (2019), [Bayesian Stochastic Blockmodeling](https://doi.org/10.1002/9781119483298.ch11)
 - [ ] Peixoto (2020), [Latent Poisson models for networks with heterogeneous density](https://doi.org/10.1103/PhysRevE.102.012309)
