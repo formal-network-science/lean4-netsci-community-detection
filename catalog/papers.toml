@@ -777,7 +777,8 @@ title = "Entropy of stochastic blockmodel ensembles"
 url = "https://doi.org/10.1103/PhysRevE.85.056122"
 kind = "theory"
 root = "Peixoto2012"
-status = "in-progress"
+status = "formalized"
+commit = "8414cbeb24336945318fdfec3a8fe552bb04b1fe"
 builds_on = ["karrer2011", "bickel2009"]
 
 [[paper]]
