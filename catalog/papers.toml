@@ -776,12 +776,9 @@ year = "2012"
 title = "Entropy of stochastic blockmodel ensembles"
 url = "https://doi.org/10.1103/PhysRevE.85.056122"
 kind = "theory"
-root = "Sbm"
-paper = "Peixoto2012"
-repo = "lean4-sbm"
+root = "Peixoto2012"
 status = "in-progress"
 builds_on = ["karrer2011", "bickel2009"]
-note = "The formalization of lean4-sbm starts here, with Section III A, Equations (1) and (2)."
 
 [[paper]]
 id = "peixoto2019"
