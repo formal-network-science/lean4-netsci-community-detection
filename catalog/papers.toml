@@ -972,7 +972,8 @@ title = "Nonparametric Bayesian inference of the microcanonical stochastic block
 url = "https://doi.org/10.1103/PhysRevE.95.012317"
 kind = "theory+method"
 root = "Peixoto2017"
-status = "in-progress"
+status = "formalized"
+commit = "ebc00ef1e064eb157b6281a682a2457e8143cd91"
 note = "Its microcanonical degree-corrected model generates multigraphs, with self-loops and parallel edges, also when the observed network is simple. arXiv 1610.02703 (2016)."
 starred = true
 

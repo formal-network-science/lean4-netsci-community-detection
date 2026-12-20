@@ -40,9 +40,9 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | [9. Block models, degree correction and graph ensembles](#9-block-models-degree-correction-and-graph-ensembles) | 5 | 2 | 0 | 0 | 3 |
 | [10. Consensus and uncertain assignments](#10-consensus-and-uncertain-assignments) | 9 | 0 | 0 | 0 | 9 |
 | [11. Cores and dense subgraph clustering](#11-cores-and-dense-subgraph-clustering) | 2 | 0 | 0 | 0 | 2 |
-| [12. SBM resolution limits and nested model selection](#12-sbm-resolution-limits-and-nested-model-selection) | 4 | 1 | 2 | 0 | 1 |
+| [12. SBM resolution limits and nested model selection](#12-sbm-resolution-limits-and-nested-model-selection) | 4 | 2 | 1 | 0 | 1 |
 | [13. Block model inference algorithms](#13-block-model-inference-algorithms) | 3 | 0 | 0 | 0 | 3 |
-| **All** | **70** | **3** | **2** | **0** | **65** |
+| **All** | **70** | **4** | **1** | **0** | **65** |
 
 <!-- END catalog:summary -->
 
@@ -159,7 +159,7 @@ The starred papers (★) are a shorter route through the field.
 
 - [ ] Peixoto (2013), [Parsimonious Module Inference in Large Networks](https://doi.org/10.1103/PhysRevLett.110.148701)
 - [x] ★ Peixoto (2014), [Hierarchical Block Structures and High-Resolution Model Selection in Large Networks](https://doi.org/10.1103/PhysRevX.4.011047): [lean4-peixoto2014-hierarchical](https://github.com/formal-network-science/lean4-peixoto2014-hierarchical)
-- [ ] ★ Peixoto (2017), [Nonparametric Bayesian inference of the microcanonical stochastic block model](https://doi.org/10.1103/PhysRevE.95.012317), in progress
+- [x] ★ Peixoto (2017), [Nonparametric Bayesian inference of the microcanonical stochastic block model](https://doi.org/10.1103/PhysRevE.95.012317): [lean4-peixoto2017](https://github.com/formal-network-science/lean4-peixoto2017)
 - [ ] Zhang, Peixoto (2020), [Statistical inference of assortative community structures](https://doi.org/10.1103/PhysRevResearch.2.043271), in progress
 
 ### 13. Block model inference algorithms
