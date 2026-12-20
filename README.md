@@ -63,10 +63,10 @@ The starred papers (★) are a shorter route through the field.
 
 ### 1. Objectives and resolution
 
-- [ ] Newman, Girvan (2004), [Finding and evaluating community structure in networks](https://doi.org/10.1103/PhysRevE.69.026113)
+- [ ] ★ Newman, Girvan (2004), [Finding and evaluating community structure in networks](https://doi.org/10.1103/PhysRevE.69.026113)
 - [ ] Radicchi et al. (2004), [Defining and identifying communities in networks](https://doi.org/10.1073/pnas.0400054101)
 - [ ] Reichardt, Bornholdt (2006), [Statistical mechanics of community detection](https://doi.org/10.1103/PhysRevE.74.016110)
-- [ ] Fortunato, Barthélemy (2007), [Resolution limit in community detection](https://doi.org/10.1073/pnas.0605965104)
+- [ ] ★ Fortunato, Barthélemy (2007), [Resolution limit in community detection](https://doi.org/10.1073/pnas.0605965104)
 - [ ] Brandes et al. (2008), [On Modularity Clustering](https://doi.org/10.1109/TKDE.2007.190689)
 - [ ] Traag, Van Dooren, Nesterov (2011), [Narrow scope for resolution-limit-free community detection](https://doi.org/10.1103/PhysRevE.84.016114)
 - [ ] Newman (2016), [Equivalence between modularity optimization and maximum likelihood methods for community detection](https://doi.org/10.1103/PhysRevE.94.052315)
@@ -74,24 +74,24 @@ The starred papers (★) are a shorter route through the field.
 
 ### 2. Divisive, greedy and multilevel algorithms
 
-- [ ] Girvan, Newman (2002), [Community structure in social and biological networks](https://doi.org/10.1073/pnas.122653799)
+- [ ] ★ Girvan, Newman (2002), [Community structure in social and biological networks](https://doi.org/10.1073/pnas.122653799)
 - [ ] Clauset, Newman, Moore (2004), [Finding community structure in very large networks](https://doi.org/10.1103/PhysRevE.70.066111)
 - [ ] Raghavan, Albert, Kumara (2007), [Near linear time algorithm to detect community structures in large-scale networks](https://doi.org/10.1103/PhysRevE.76.036106)
-- [ ] Blondel, Guillaume, Lambiotte, Lefebvre (2008), [Fast unfolding of communities in large networks](https://doi.org/10.1088/1742-5468/2008/10/P10008)
-- [ ] Traag, Waltman, van Eck (2019), [From Louvain to Leiden: guaranteeing well-connected communities](https://doi.org/10.1038/s41598-019-41695-z)
+- [ ] ★ Blondel, Guillaume, Lambiotte, Lefebvre (2008), [Fast unfolding of communities in large networks](https://doi.org/10.1088/1742-5468/2008/10/P10008)
+- [ ] ★ Traag, Waltman, van Eck (2019), [From Louvain to Leiden: guaranteeing well-connected communities](https://doi.org/10.1038/s41598-019-41695-z)
 
 ### 3. Spectral and matrix methods
 
 - [ ] Shi, Malik (2000), [Normalized cuts and image segmentation](https://doi.org/10.1109/34.868688)
 - [ ] Newman (2006), [Modularity and community structure in networks](https://doi.org/10.1073/pnas.0601602103)
 - [ ] von Luxburg (2007), [A tutorial on spectral clustering](https://doi.org/10.1007/s11222-007-9033-z)
-- [ ] Krzakala et al. (2013), [Spectral redemption in clustering sparse networks](https://doi.org/10.1073/pnas.1312486110)
+- [ ] ★ Krzakala et al. (2013), [Spectral redemption in clustering sparse networks](https://doi.org/10.1073/pnas.1312486110)
 - [ ] Le, Levina (2022), [Estimating the number of communities by spectral methods](https://doi.org/10.1214/21-EJS1971)
 
 ### 4. Random walks, flow and compression
 
 - [ ] Pons, Latapy (2006), [Computing Communities in Large Networks Using Random Walks](https://doi.org/10.7155/jgaa.00124)
-- [ ] Rosvall, Bergstrom (2008), [Maps of random walks on complex networks reveal community structure](https://doi.org/10.1073/pnas.0706851105)
+- [ ] ★ Rosvall, Bergstrom (2008), [Maps of random walks on complex networks reveal community structure](https://doi.org/10.1073/pnas.0706851105)
 - [ ] van Dongen (2008), [Graph Clustering Via a Discrete Uncoupling Process](https://doi.org/10.1137/040608635)
 - [ ] Rosvall, Axelsson, Bergstrom (2009), [The map equation](https://doi.org/10.1140/epjst/e2010-01179-1)
 - [ ] Delvenne, Yaliraki, Barahona (2010), [Stability of graph communities across time scales](https://doi.org/10.1073/pnas.0903215107)
@@ -108,14 +108,14 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Fortunato, Hric (2016), [Community detection in networks: A user guide](https://doi.org/10.1016/j.physrep.2016.09.002)
 - [ ] Peel, Larremore, Clauset (2017), [The ground truth about metadata and community detection in networks](https://doi.org/10.1126/sciadv.1602548)
 - [ ] Gates, Wood, Hetrick, Ahn (2019), [Element-centric clustering comparison unifies overlaps and hierarchy](https://doi.org/10.1038/s41598-019-44892-y)
-- [ ] ★ Vaca-Ramírez, Peixoto (2022), [Systematic assessment of the quality of fit of the stochastic block model for empirical networks](https://doi.org/10.1103/PhysRevE.105.054311)
+- [ ] Vaca-Ramírez, Peixoto (2022), [Systematic assessment of the quality of fit of the stochastic block model for empirical networks](https://doi.org/10.1103/PhysRevE.105.054311)
 - [ ] Karwa et al. (2024), [Monte Carlo goodness-of-fit tests for degree corrected and related stochastic blockmodels](https://doi.org/10.1093/jrsssb/qkad084)
 
 ### 6. Connectivity and refinement
 
-- [ ] Park et al. (2024), [Well-connectedness and community detection](https://doi.org/10.1371/journal.pcsy.0000009)
+- [ ] ★ Park et al. (2024), [Well-connectedness and community detection](https://doi.org/10.1371/journal.pcsy.0000009)
 - [ ] Ramavarapu et al. (2024), [CM++ - A Meta-method for Well-Connected Community Detection](https://doi.org/10.21105/joss.06073)
-- [ ] ★ Park et al. (2025), [Improved Community Detection Using Stochastic Block Models](https://doi.org/10.1007/978-3-031-82435-7_9)
+- [ ] Park et al. (2025), [Improved Community Detection Using Stochastic Block Models](https://doi.org/10.1007/978-3-031-82435-7_9)
 - [ ] Vu-Le, Park, Chen, Warnow (2026), [Using stochastic block models for community detection](https://doi.org/10.1007/s41109-025-00747-2)
 
 ### 7. Local and seeded communities
@@ -126,7 +126,7 @@ The starred papers (★) are a shorter route through the field.
 
 ### 8. Overlapping and multiscale communities
 
-- [ ] Palla, Derényi, Farkas, Vicsek (2005), [Uncovering the overlapping community structure of complex networks in nature and society](https://doi.org/10.1038/nature03607)
+- [ ] ★ Palla, Derényi, Farkas, Vicsek (2005), [Uncovering the overlapping community structure of complex networks in nature and society](https://doi.org/10.1038/nature03607)
 - [ ] Ahn, Bagrow, Lehmann (2010), [Link communities reveal multiscale complexity in networks](https://doi.org/10.1038/nature09182)
 - [ ] Gregory (2010), [Finding overlapping communities in networks by label propagation](https://doi.org/10.1088/1367-2630/12/10/103018)
 - [ ] Lancichinetti, Radicchi, Ramasco, Fortunato (2011), [Finding Statistically Significant Communities in Networks](https://doi.org/10.1371/journal.pone.0018961)
@@ -134,9 +134,9 @@ The starred papers (★) are a shorter route through the field.
 
 ### 9. Block models, degree correction and graph ensembles
 
-- [ ] Holland, Laskey, Leinhardt (1983), [Stochastic blockmodels: First steps](https://doi.org/10.1016/0378-8733(83)90021-7)
+- [ ] ★ Holland, Laskey, Leinhardt (1983), [Stochastic blockmodels: First steps](https://doi.org/10.1016/0378-8733(83)90021-7)
 - [ ] ★ Karrer, Newman (2011), [Stochastic blockmodels and community structure in networks](https://doi.org/10.1103/PhysRevE.83.016107)
-- [ ] ★ Peixoto (2012), [Entropy of stochastic blockmodel ensembles](https://doi.org/10.1103/PhysRevE.85.056122), in progress
+- [ ] Peixoto (2012), [Entropy of stochastic blockmodel ensembles](https://doi.org/10.1103/PhysRevE.85.056122), in progress
 - [ ] Peixoto (2019), [Bayesian Stochastic Blockmodeling](https://doi.org/10.1002/9781119483298.ch11)
 - [ ] Peixoto (2020), [Latent Poisson models for networks with heterogeneous density](https://doi.org/10.1103/PhysRevE.102.012309)
 
@@ -162,13 +162,13 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Peixoto (2013), [Parsimonious Module Inference in Large Networks](https://doi.org/10.1103/PhysRevLett.110.148701)
 - [ ] ★ Peixoto (2014), [Hierarchical Block Structures and High-Resolution Model Selection in Large Networks](https://doi.org/10.1103/PhysRevX.4.011047)
 - [ ] ★ Peixoto (2017), [Nonparametric Bayesian inference of the microcanonical stochastic block model](https://doi.org/10.1103/PhysRevE.95.012317)
-- [ ] ★ Zhang, Peixoto (2020), [Statistical inference of assortative community structures](https://doi.org/10.1103/PhysRevResearch.2.043271)
+- [ ] Zhang, Peixoto (2020), [Statistical inference of assortative community structures](https://doi.org/10.1103/PhysRevResearch.2.043271)
 
 ### 13. Block model inference algorithms
 
-- [ ] Decelle, Krzakala, Moore, Zdeborová (2011), [Asymptotic analysis of the stochastic block model for modular networks and its algorithmic applications](https://doi.org/10.1103/PhysRevE.84.066106)
-- [ ] ★ Peixoto (2014), [Efficient Monte Carlo and greedy heuristic for the inference of stochastic block models](https://doi.org/10.1103/PhysRevE.89.012804)
-- [ ] ★ Peixoto (2020), [Merge-split Markov chain Monte Carlo for community detection](https://doi.org/10.1103/PhysRevE.102.012305)
+- [ ] ★ Decelle, Krzakala, Moore, Zdeborová (2011), [Asymptotic analysis of the stochastic block model for modular networks and its algorithmic applications](https://doi.org/10.1103/PhysRevE.84.066106)
+- [ ] Peixoto (2014), [Efficient Monte Carlo and greedy heuristic for the inference of stochastic block models](https://doi.org/10.1103/PhysRevE.89.012804)
+- [ ] Peixoto (2020), [Merge-split Markov chain Monte Carlo for community detection](https://doi.org/10.1103/PhysRevE.102.012305)
 
 <!-- END catalog:papers -->
 
