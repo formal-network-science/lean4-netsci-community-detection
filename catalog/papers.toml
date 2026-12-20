@@ -1022,6 +1022,7 @@ root = "Sbm"
 paper = "Zhang2020"
 repo = "lean4-sbm"
 status = "in-progress"
+builds_on = ["peixoto2017", "hastings1970"]
 
 # ---------------------------------------------------------------------------------------------
 # 13. Block model inference algorithms
