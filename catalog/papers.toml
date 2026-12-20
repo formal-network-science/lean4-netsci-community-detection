@@ -764,7 +764,7 @@ url = "https://doi.org/10.1103/PhysRevE.83.016107"
 kind = "theory+method"
 root = "Karrer2011"
 status = "formalized"
-commit = "12a048beeec097d07d2d4c0ccf66a71f2683ebea"
+commit = "a525c2bf418cea7998a950dcf9999d381061d699"
 starred = true
 
 [[paper]]
