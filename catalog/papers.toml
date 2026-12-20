@@ -984,11 +984,10 @@ year = "2014"
 title = "Hierarchical Block Structures and High-Resolution Model Selection in Large Networks"
 url = "https://doi.org/10.1103/PhysRevX.4.011047"
 kind = "theory+method"
-root = "Sbm"
-paper = "Peixoto2014Hierarchical"
-repo = "lean4-sbm"
-status = "in-progress"
-builds_on = ["peixoto2013"]
+root = "Peixoto2014Hierarchical"
+status = "formalized"
+commit = "9de977a3da130f1b1a0685fbb7b0631a759037f1"
+builds_on = ["peixoto2012", "peixoto2013"]
 starred = true
 
 [[paper]]
