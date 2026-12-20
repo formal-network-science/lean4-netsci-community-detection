@@ -37,12 +37,12 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | [6. Connectivity and refinement](#6-connectivity-and-refinement) | 4 | 0 | 0 | 0 | 4 |
 | [7. Local and seeded communities](#7-local-and-seeded-communities) | 3 | 0 | 0 | 0 | 3 |
 | [8. Overlapping and multiscale communities](#8-overlapping-and-multiscale-communities) | 5 | 0 | 0 | 0 | 5 |
-| [9. Block models, degree correction and graph ensembles](#9-block-models-degree-correction-and-graph-ensembles) | 5 | 0 | 1 | 0 | 4 |
+| [9. Block models, degree correction and graph ensembles](#9-block-models-degree-correction-and-graph-ensembles) | 5 | 0 | 2 | 0 | 3 |
 | [10. Consensus and uncertain assignments](#10-consensus-and-uncertain-assignments) | 9 | 0 | 0 | 0 | 9 |
 | [11. Cores and dense subgraph clustering](#11-cores-and-dense-subgraph-clustering) | 2 | 0 | 0 | 0 | 2 |
-| [12. SBM resolution limits and nested model selection](#12-sbm-resolution-limits-and-nested-model-selection) | 4 | 0 | 0 | 0 | 4 |
+| [12. SBM resolution limits and nested model selection](#12-sbm-resolution-limits-and-nested-model-selection) | 4 | 0 | 3 | 0 | 1 |
 | [13. Block model inference algorithms](#13-block-model-inference-algorithms) | 3 | 0 | 0 | 0 | 3 |
-| **All** | **70** | **0** | **1** | **0** | **69** |
+| **All** | **70** | **0** | **5** | **0** | **65** |
 
 <!-- END catalog:summary -->
 
@@ -135,7 +135,7 @@ The starred papers (★) are a shorter route through the field.
 ### 9. Block models, degree correction and graph ensembles
 
 - [ ] ★ Holland, Laskey, Leinhardt (1983), [Stochastic blockmodels: First steps](https://doi.org/10.1016/0378-8733(83)90021-7)
-- [ ] ★ Karrer, Newman (2011), [Stochastic blockmodels and community structure in networks](https://doi.org/10.1103/PhysRevE.83.016107)
+- [ ] ★ Karrer, Newman (2011), [Stochastic blockmodels and community structure in networks](https://doi.org/10.1103/PhysRevE.83.016107), in progress
 - [ ] Peixoto (2012), [Entropy of stochastic blockmodel ensembles](https://doi.org/10.1103/PhysRevE.85.056122), in progress
 - [ ] Peixoto (2019), [Bayesian Stochastic Blockmodeling](https://doi.org/10.1002/9781119483298.ch11)
 - [ ] Peixoto (2020), [Latent Poisson models for networks with heterogeneous density](https://doi.org/10.1103/PhysRevE.102.012309)
@@ -160,9 +160,9 @@ The starred papers (★) are a shorter route through the field.
 ### 12. SBM resolution limits and nested model selection
 
 - [ ] Peixoto (2013), [Parsimonious Module Inference in Large Networks](https://doi.org/10.1103/PhysRevLett.110.148701)
-- [ ] ★ Peixoto (2014), [Hierarchical Block Structures and High-Resolution Model Selection in Large Networks](https://doi.org/10.1103/PhysRevX.4.011047)
-- [ ] ★ Peixoto (2017), [Nonparametric Bayesian inference of the microcanonical stochastic block model](https://doi.org/10.1103/PhysRevE.95.012317)
-- [ ] Zhang, Peixoto (2020), [Statistical inference of assortative community structures](https://doi.org/10.1103/PhysRevResearch.2.043271)
+- [ ] ★ Peixoto (2014), [Hierarchical Block Structures and High-Resolution Model Selection in Large Networks](https://doi.org/10.1103/PhysRevX.4.011047), in progress
+- [ ] ★ Peixoto (2017), [Nonparametric Bayesian inference of the microcanonical stochastic block model](https://doi.org/10.1103/PhysRevE.95.012317), in progress
+- [ ] Zhang, Peixoto (2020), [Statistical inference of assortative community structures](https://doi.org/10.1103/PhysRevResearch.2.043271), in progress
 
 ### 13. Block model inference algorithms
 

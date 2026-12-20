@@ -765,7 +765,7 @@ kind = "theory+method"
 root = "Sbm"
 paper = "Karrer2011"
 repo = "lean4-sbm"
-status = "todo"
+status = "in-progress"
 starred = true
 
 [[paper]]
@@ -989,7 +989,7 @@ kind = "theory+method"
 root = "Sbm"
 paper = "Peixoto2014Hierarchical"
 repo = "lean4-sbm"
-status = "todo"
+status = "in-progress"
 builds_on = ["peixoto2013"]
 starred = true
 
@@ -1005,7 +1005,7 @@ kind = "theory+method"
 root = "Sbm"
 paper = "Peixoto2017"
 repo = "lean4-sbm"
-status = "todo"
+status = "in-progress"
 note = "Its microcanonical degree-corrected model generates multigraphs, with self-loops and parallel edges, also when the observed network is simple. arXiv 1610.02703 (2016)."
 starred = true
 
@@ -1021,7 +1021,7 @@ kind = "theory+method"
 root = "Sbm"
 paper = "Zhang2020"
 repo = "lean4-sbm"
-status = "todo"
+status = "in-progress"
 
 # ---------------------------------------------------------------------------------------------
 # 13. Block model inference algorithms
