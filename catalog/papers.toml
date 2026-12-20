@@ -781,6 +781,7 @@ root = "Sbm"
 paper = "Peixoto2012"
 repo = "lean4-sbm"
 status = "in-progress"
+builds_on = ["karrer2011", "bickel2009"]
 note = "The formalization of lean4-sbm starts here, with Section III A, Equations (1) and (2)."
 
 [[paper]]
