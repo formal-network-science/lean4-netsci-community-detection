@@ -1015,9 +1015,7 @@ year = "2020"
 title = "Statistical inference of assortative community structures"
 url = "https://doi.org/10.1103/PhysRevResearch.2.043271"
 kind = "theory+method"
-root = "Sbm"
-paper = "Zhang2020"
-repo = "lean4-sbm"
+root = "Zhang2020"
 status = "in-progress"
 builds_on = ["peixoto2017", "hastings1970"]
 
