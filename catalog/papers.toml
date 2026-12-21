@@ -758,7 +758,7 @@ url = "https://doi.org/10.1103/PhysRevE.85.056122"
 kind = "theory"
 root = "Peixoto2012"
 status = "formalized"
-commit = "8414cbeb24336945318fdfec3a8fe552bb04b1fe"
+commit = "78eacabf78e269720f067d9e20eb7a7dda87b306"
 builds_on = ["karrer2011", "bickel2009"]
 
 [[paper]]
@@ -958,7 +958,7 @@ url = "https://doi.org/10.1103/PhysRevX.4.011047"
 kind = "theory+method"
 root = "Peixoto2014Hierarchical"
 status = "formalized"
-commit = "9de977a3da130f1b1a0685fbb7b0631a759037f1"
+commit = "a5412882014ead2daedb890a1c133204de085853"
 builds_on = ["peixoto2012", "peixoto2013"]
 starred = true
 
