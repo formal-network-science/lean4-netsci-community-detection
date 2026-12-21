@@ -988,8 +988,9 @@ url = "https://doi.org/10.1103/PhysRevResearch.2.043271"
 kind = "theory+method"
 root = "Zhang2020"
 status = "formalized"
-commit = "8a1c7d56435d5bab33edc59ba29e2c96470baf59"
+commit = "23bff830ab0307a67b96224fd1608d5b2b5c3d27"
 builds_on = ["peixoto2017", "hastings1970"]
+uses = ["lean4-netsci-sbm"]
 
 # ---------------------------------------------------------------------------------------------
 # 13. Block model inference algorithms
