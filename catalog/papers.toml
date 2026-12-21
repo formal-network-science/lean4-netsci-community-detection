@@ -987,7 +987,8 @@ title = "Statistical inference of assortative community structures"
 url = "https://doi.org/10.1103/PhysRevResearch.2.043271"
 kind = "theory+method"
 root = "Zhang2020"
-status = "in-progress"
+status = "formalized"
+commit = "6300d58b635d6281fb44985bc82cafc51d5e7f2e"
 builds_on = ["peixoto2017", "hastings1970"]
 
 # ---------------------------------------------------------------------------------------------
