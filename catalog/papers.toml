@@ -401,7 +401,8 @@ title = "Fast unfolding of communities in large networks"
 url = "https://doi.org/10.1088/1742-5468/2008/10/P10008"
 kind = "method"
 root = "Louvain"
-status = "todo"
+status = "formalized"
+commit = "c3c4e3ca54344d798532183136a172e7b161e61e"
 starred = true
 
 [[paper]]

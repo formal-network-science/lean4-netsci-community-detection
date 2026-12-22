@@ -30,7 +30,7 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Objectives and resolution](#1-objectives-and-resolution) | 18 | 0 | 0 | 0 | 18 |
-| [2. Divisive, greedy and multilevel algorithms](#2-divisive-greedy-and-multilevel-algorithms) | 10 | 0 | 0 | 0 | 10 |
+| [2. Divisive, greedy and multilevel algorithms](#2-divisive-greedy-and-multilevel-algorithms) | 10 | 1 | 0 | 0 | 9 |
 | [3. Spectral and matrix methods](#3-spectral-and-matrix-methods) | 13 | 0 | 0 | 0 | 13 |
 | [4. Random walks, flow and compression](#4-random-walks-flow-and-compression) | 10 | 0 | 0 | 0 | 10 |
 | [5. Evaluation, comparison and goodness of fit](#5-evaluation-comparison-and-goodness-of-fit) | 22 | 0 | 0 | 0 | 22 |
@@ -42,7 +42,7 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | [11. Cores and dense subgraph clustering](#11-cores-and-dense-subgraph-clustering) | 5 | 0 | 0 | 0 | 5 |
 | [12. SBM resolution limits and nested model selection](#12-sbm-resolution-limits-and-nested-model-selection) | 10 | 3 | 0 | 0 | 7 |
 | [13. Block model inference algorithms](#13-block-model-inference-algorithms) | 10 | 0 | 0 | 0 | 10 |
-| **All** | **157** | **6** | **0** | **0** | **151** |
+| **All** | **157** | **7** | **0** | **0** | **150** |
 
 <!-- END catalog:summary -->
 
@@ -88,7 +88,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Newman (2004), [Fast algorithm for detecting community structure in networks](https://doi.org/10.1103/PhysRevE.69.066133)
 - [ ] Duch, Arenas (2005), [Community detection in complex networks using extremal optimization](https://doi.org/10.1103/PhysRevE.72.027104)
 - [ ] Raghavan, Albert, Kumara (2007), [Near linear time algorithm to detect community structures in large-scale networks](https://doi.org/10.1103/PhysRevE.76.036106)
-- [ ] ★ Blondel, Guillaume, Lambiotte, Lefebvre (2008), [Fast unfolding of communities in large networks](https://doi.org/10.1088/1742-5468/2008/10/P10008)
+- [x] ★ Blondel, Guillaume, Lambiotte, Lefebvre (2008), [Fast unfolding of communities in large networks](https://doi.org/10.1088/1742-5468/2008/10/P10008): [lean4-louvain](https://github.com/formal-network-science/lean4-louvain)
 - [ ] Barber, Clark (2009), [Detecting network communities by propagating labels under constraints](https://doi.org/10.1103/PhysRevE.80.026129)
 - [ ] ★ Traag, Waltman, van Eck (2019), [From Louvain to Leiden: guaranteeing well-connected communities](https://doi.org/10.1038/s41598-019-41695-z)
 - [ ] Traag, Šubelj (2023), [Large network community detection by fast label propagation](https://doi.org/10.1038/s41598-023-29610-z)
