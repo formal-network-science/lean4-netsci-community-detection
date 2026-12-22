@@ -758,7 +758,7 @@ url = "https://doi.org/10.1103/PhysRevE.85.056122"
 kind = "theory"
 root = "Peixoto2012"
 status = "formalized"
-commit = "78eacabf78e269720f067d9e20eb7a7dda87b306"
+commit = "a0437f9967f9b231ec98e89741437d7333886a88"
 builds_on = ["karrer2011", "bickel2009"]
 
 [[paper]]
@@ -973,7 +973,7 @@ url = "https://doi.org/10.1103/PhysRevE.95.012317"
 kind = "theory+method"
 root = "Peixoto2017"
 status = "formalized"
-commit = "6445ad93738ee2c66ac4cbcbb8d598fe23d53a9b"
+commit = "b3bd592fc6d085a0fcd2741ec0d21e24b4e0d34c"
 uses = ["lean4-netsci-sbm"]
 note = "Its microcanonical degree-corrected model generates multigraphs, with self-loops and parallel edges, also when the observed network is simple. arXiv 1610.02703 (2016)."
 starred = true
