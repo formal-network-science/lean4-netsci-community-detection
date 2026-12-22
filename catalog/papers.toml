@@ -730,7 +730,8 @@ title = "Stochastic blockmodels: First steps"
 url = "https://doi.org/10.1016/0378-8733(83)90021-7"
 kind = "theory"
 root = "Holland1983"
-status = "todo"
+status = "formalized"
+commit = "ef9ef053a55891bd9456d19f7369ab5212735571"
 starred = true
 
 [[paper]]

@@ -37,12 +37,12 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | [6. Connectivity and refinement](#6-connectivity-and-refinement) | 4 | 0 | 0 | 0 | 4 |
 | [7. Local and seeded communities](#7-local-and-seeded-communities) | 3 | 0 | 0 | 0 | 3 |
 | [8. Overlapping and multiscale communities](#8-overlapping-and-multiscale-communities) | 5 | 0 | 0 | 0 | 5 |
-| [9. Block models, degree correction and graph ensembles](#9-block-models-degree-correction-and-graph-ensembles) | 5 | 2 | 0 | 0 | 3 |
+| [9. Block models, degree correction and graph ensembles](#9-block-models-degree-correction-and-graph-ensembles) | 5 | 3 | 0 | 0 | 2 |
 | [10. Consensus and uncertain assignments](#10-consensus-and-uncertain-assignments) | 9 | 0 | 0 | 0 | 9 |
 | [11. Cores and dense subgraph clustering](#11-cores-and-dense-subgraph-clustering) | 2 | 0 | 0 | 0 | 2 |
 | [12. SBM resolution limits and nested model selection](#12-sbm-resolution-limits-and-nested-model-selection) | 4 | 3 | 0 | 0 | 1 |
 | [13. Block model inference algorithms](#13-block-model-inference-algorithms) | 3 | 0 | 0 | 0 | 3 |
-| **All** | **70** | **5** | **0** | **0** | **65** |
+| **All** | **70** | **6** | **0** | **0** | **64** |
 
 <!-- END catalog:summary -->
 
@@ -132,7 +132,7 @@ The starred papers (★) are a shorter route through the field.
 
 ### 9. Block models, degree correction and graph ensembles
 
-- [ ] ★ Holland, Laskey, Leinhardt (1983), [Stochastic blockmodels: First steps](https://doi.org/10.1016/0378-8733(83)90021-7)
+- [x] ★ Holland, Laskey, Leinhardt (1983), [Stochastic blockmodels: First steps](https://doi.org/10.1016/0378-8733(83)90021-7): [lean4-holland1983](https://github.com/formal-network-science/lean4-holland1983)
 - [x] ★ Karrer, Newman (2011), [Stochastic blockmodels and community structure in networks](https://doi.org/10.1103/PhysRevE.83.016107): [lean4-karrer2011](https://github.com/formal-network-science/lean4-karrer2011)
 - [x] Peixoto (2012), [Entropy of stochastic blockmodel ensembles](https://doi.org/10.1103/PhysRevE.85.056122): [lean4-peixoto2012](https://github.com/formal-network-science/lean4-peixoto2012)
 - [ ] Peixoto (2019), [Bayesian Stochastic Blockmodeling](https://doi.org/10.1002/9781119483298.ch11)
