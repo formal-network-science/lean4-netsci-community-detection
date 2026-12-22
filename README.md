@@ -29,8 +29,8 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Objectives and resolution](#1-objectives-and-resolution) | 18 | 1 | 0 | 4 | 13 |
-| [2. Divisive, greedy and multilevel algorithms](#2-divisive-greedy-and-multilevel-algorithms) | 10 | 1 | 0 | 0 | 9 |
+| [1. Objectives and resolution](#1-objectives-and-resolution) | 18 | 1 | 0 | 5 | 12 |
+| [2. Divisive, greedy and multilevel algorithms](#2-divisive-greedy-and-multilevel-algorithms) | 10 | 2 | 0 | 0 | 8 |
 | [3. Spectral and matrix methods](#3-spectral-and-matrix-methods) | 13 | 0 | 0 | 0 | 13 |
 | [4. Random walks, flow and compression](#4-random-walks-flow-and-compression) | 10 | 0 | 0 | 0 | 10 |
 | [5. Evaluation, comparison and goodness of fit](#5-evaluation-comparison-and-goodness-of-fit) | 22 | 0 | 0 | 1 | 21 |
@@ -42,7 +42,7 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | [11. Cores and dense subgraph clustering](#11-cores-and-dense-subgraph-clustering) | 5 | 0 | 0 | 0 | 5 |
 | [12. SBM resolution limits and nested model selection](#12-sbm-resolution-limits-and-nested-model-selection) | 10 | 3 | 0 | 0 | 7 |
 | [13. Block model inference algorithms](#13-block-model-inference-algorithms) | 10 | 0 | 0 | 0 | 10 |
-| **All** | **157** | **8** | **0** | **5** | **144** |
+| **All** | **157** | **9** | **0** | **6** | **142** |
 
 <!-- END catalog:summary -->
 
@@ -71,7 +71,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] ★ Brandes et al. (2008), [On Modularity Clustering](https://doi.org/10.1109/TKDE.2007.190689), partly covered by lean4-fortunato2007
 - [ ] Arenas, Fernández, Gómez (2008), [Analysis of the structure of complex networks at different resolution levels](https://doi.org/10.1088/1367-2630/10/5/053039)
 - [ ] Good, de Montjoye, Clauset (2010), [Performance of modularity maximization in practical contexts](https://doi.org/10.1103/PhysRevE.81.046106)
-- [ ] Traag, Van Dooren, Nesterov (2011), [Narrow scope for resolution-limit-free community detection](https://doi.org/10.1103/PhysRevE.84.016114)
+- [ ] Traag, Van Dooren, Nesterov (2011), [Narrow scope for resolution-limit-free community detection](https://doi.org/10.1103/PhysRevE.84.016114), partly covered by lean4-leiden
 - [ ] Lancichinetti, Fortunato (2011), [Limits of modularity maximization in community detection](https://doi.org/10.1103/PhysRevE.84.066122)
 - [ ] Bagrow (2012), [Communities and bottlenecks: Trees and treelike networks have high modularity](https://doi.org/10.1103/PhysRevE.85.066118)
 - [ ] DasGupta, Desai (2013), [On the complexity of Newman’s community finding approach for biological and social networks](https://doi.org/10.1016/j.jcss.2012.04.003)
@@ -90,7 +90,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Raghavan, Albert, Kumara (2007), [Near linear time algorithm to detect community structures in large-scale networks](https://doi.org/10.1103/PhysRevE.76.036106)
 - [x] ★ Blondel, Guillaume, Lambiotte, Lefebvre (2008), [Fast unfolding of communities in large networks](https://doi.org/10.1088/1742-5468/2008/10/P10008): [lean4-louvain](https://github.com/formal-network-science/lean4-louvain)
 - [ ] Barber, Clark (2009), [Detecting network communities by propagating labels under constraints](https://doi.org/10.1103/PhysRevE.80.026129)
-- [ ] ★ Traag, Waltman, van Eck (2019), [From Louvain to Leiden: guaranteeing well-connected communities](https://doi.org/10.1038/s41598-019-41695-z)
+- [x] ★ Traag, Waltman, van Eck (2019), [From Louvain to Leiden: guaranteeing well-connected communities](https://doi.org/10.1038/s41598-019-41695-z): [lean4-leiden](https://github.com/formal-network-science/lean4-leiden)
 - [ ] Traag, Šubelj (2023), [Large network community detection by fast label propagation](https://doi.org/10.1038/s41598-023-29610-z)
 
 ### 3. Spectral and matrix methods

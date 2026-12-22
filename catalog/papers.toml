@@ -240,7 +240,10 @@ title = "Narrow scope for resolution-limit-free community detection"
 url = "https://doi.org/10.1103/PhysRevE.84.016114"
 kind = "theory"
 root = "Traag2011"
-status = "todo"
+status = "partial"
+covered_by = [
+  { repo = "lean4-leiden", what = "the Constant Potts Model, and the resolution as a threshold: in a partition that no move of a set of nodes improves, the density inside each community is at least the resolution, and the density between two communities at most the resolution (Leiden.quality_cpm, Leiden.density_threshold)" },
+]
 
 [[paper]]
 id = "lancichinetti2011"
@@ -442,8 +445,8 @@ title = "From Louvain to Leiden: guaranteeing well-connected communities"
 url = "https://doi.org/10.1038/s41598-019-41695-z"
 kind = "theory+algorithm"
 root = "Leiden"
-status = "todo"
-builds_on = ["louvain"]
+status = "formalized"
+commit = "0c00300354115f77f58438b397aeb5aa6825d890"
 starred = true
 
 [[paper]]
