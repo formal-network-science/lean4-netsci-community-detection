@@ -102,8 +102,11 @@ title = "Finding and evaluating community structure in networks"
 url = "https://doi.org/10.1103/PhysRevE.69.026113"
 kind = "method"
 root = "Newman2004"
-status = "todo"
+status = "partial"
 starred = true
+covered_by = [
+  { repo = "lean4-fortunato2007", what = "the modularity of a partition, defined by the matrix of the fractions of edges between communities, and the two forms of its Eq. (5) (External.NewmanGirvan2004.modularity, External.NewmanGirvan2004.equation5)" },
+]
 
 [[paper]]
 id = "radicchi2004"
@@ -115,7 +118,10 @@ title = "Defining and identifying communities in networks"
 url = "https://doi.org/10.1073/pnas.0400054101"
 kind = "method"
 root = "Radicchi2004"
-status = "todo"
+status = "partial"
+covered_by = [
+  { repo = "lean4-fortunato2007", what = "the definition of a community in a weak sense, its Eq. (2) (External.RadicchiEtAl2004.IsWeakCommunity)" },
+]
 
 [[paper]]
 id = "guimera2004"
@@ -127,7 +133,10 @@ title = "Modularity from fluctuations in random graphs and complex networks"
 url = "https://doi.org/10.1103/PhysRevE.70.025101"
 kind = "theory"
 root = "Guimera2004"
-status = "todo"
+status = "partial"
+covered_by = [
+  { repo = "lean4-fortunato2007", what = "the maximal modularity of a one-dimensional lattice divided into equal modules, its Eqs. (3) and (4) (External.GuimeraEtAl2004.equation4, Fortunato2007.modularity_lattice)" },
+]
 
 [[paper]]
 id = "reichardt2004"
@@ -164,7 +173,9 @@ title = "Resolution limit in community detection"
 url = "https://doi.org/10.1073/pnas.0605965104"
 kind = "theory"
 root = "Fortunato2007"
-status = "todo"
+status = "formalized"
+commit = "9ac0f53369bd64a26cc407a3e5b8deab47201d73"
+builds_on = ["newman2004", "radicchi2004", "guimera2004", "danon2005"]
 starred = true
 
 [[paper]]
@@ -189,8 +200,11 @@ title = "On Modularity Clustering"
 url = "https://doi.org/10.1109/TKDE.2007.190689"
 kind = "theory"
 root = "Brandes2008"
-status = "todo"
+status = "partial"
 starred = true
+covered_by = [
+  { repo = "lean4-fortunato2007", what = "the maximal modularity of disjoint cliques of the same size, and of the cycles whose number of nodes is a square, by other arguments (Fortunato2007.equation6_cliques, Fortunato2007.isOptimal_lattice)" },
+]
 
 [[paper]]
 id = "arenas2008"
@@ -779,7 +793,10 @@ title = "Comparing community structure identification"
 url = "https://doi.org/10.1088/1742-5468/2005/09/p09008"
 kind = "empirical"
 root = "Danon2005"
-status = "todo"
+status = "partial"
+covered_by = [
+  { repo = "lean4-fortunato2007", what = "the modularity of disjoint complete graphs of the same size, and its limit (External.DanonEtAl2005.modularity_disjointComponents)" },
+]
 
 [[paper]]
 id = "meila2005"

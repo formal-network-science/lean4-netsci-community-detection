@@ -29,11 +29,11 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Objectives and resolution](#1-objectives-and-resolution) | 18 | 0 | 0 | 0 | 18 |
+| [1. Objectives and resolution](#1-objectives-and-resolution) | 18 | 1 | 0 | 4 | 13 |
 | [2. Divisive, greedy and multilevel algorithms](#2-divisive-greedy-and-multilevel-algorithms) | 10 | 1 | 0 | 0 | 9 |
 | [3. Spectral and matrix methods](#3-spectral-and-matrix-methods) | 13 | 0 | 0 | 0 | 13 |
 | [4. Random walks, flow and compression](#4-random-walks-flow-and-compression) | 10 | 0 | 0 | 0 | 10 |
-| [5. Evaluation, comparison and goodness of fit](#5-evaluation-comparison-and-goodness-of-fit) | 22 | 0 | 0 | 0 | 22 |
+| [5. Evaluation, comparison and goodness of fit](#5-evaluation-comparison-and-goodness-of-fit) | 22 | 0 | 0 | 1 | 21 |
 | [6. Connectivity and refinement](#6-connectivity-and-refinement) | 6 | 0 | 0 | 0 | 6 |
 | [7. Local and seeded communities](#7-local-and-seeded-communities) | 5 | 0 | 0 | 0 | 5 |
 | [8. Overlapping and multiscale communities](#8-overlapping-and-multiscale-communities) | 15 | 0 | 0 | 0 | 15 |
@@ -42,7 +42,7 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | [11. Cores and dense subgraph clustering](#11-cores-and-dense-subgraph-clustering) | 5 | 0 | 0 | 0 | 5 |
 | [12. SBM resolution limits and nested model selection](#12-sbm-resolution-limits-and-nested-model-selection) | 10 | 3 | 0 | 0 | 7 |
 | [13. Block model inference algorithms](#13-block-model-inference-algorithms) | 10 | 0 | 0 | 0 | 10 |
-| **All** | **157** | **7** | **0** | **0** | **150** |
+| **All** | **157** | **8** | **0** | **5** | **144** |
 
 <!-- END catalog:summary -->
 
@@ -61,14 +61,14 @@ The starred papers (★) are a shorter route through the field.
 
 ### 1. Objectives and resolution
 
-- [ ] ★ Newman, Girvan (2004), [Finding and evaluating community structure in networks](https://doi.org/10.1103/PhysRevE.69.026113)
-- [ ] Radicchi et al. (2004), [Defining and identifying communities in networks](https://doi.org/10.1073/pnas.0400054101)
-- [ ] Guimerà, Sales-Pardo, Amaral (2004), [Modularity from fluctuations in random graphs and complex networks](https://doi.org/10.1103/PhysRevE.70.025101)
+- [ ] ★ Newman, Girvan (2004), [Finding and evaluating community structure in networks](https://doi.org/10.1103/PhysRevE.69.026113), partly covered by lean4-fortunato2007
+- [ ] Radicchi et al. (2004), [Defining and identifying communities in networks](https://doi.org/10.1073/pnas.0400054101), partly covered by lean4-fortunato2007
+- [ ] Guimerà, Sales-Pardo, Amaral (2004), [Modularity from fluctuations in random graphs and complex networks](https://doi.org/10.1103/PhysRevE.70.025101), partly covered by lean4-fortunato2007
 - [ ] Reichardt, Bornholdt (2004), [Detecting Fuzzy Community Structures in Complex Networks with a Potts Model](https://doi.org/10.1103/PhysRevLett.93.218701)
 - [ ] ★ Reichardt, Bornholdt (2006), [Statistical mechanics of community detection](https://doi.org/10.1103/PhysRevE.74.016110)
-- [ ] ★ Fortunato, Barthélemy (2007), [Resolution limit in community detection](https://doi.org/10.1073/pnas.0605965104)
+- [x] ★ Fortunato, Barthélemy (2007), [Resolution limit in community detection](https://doi.org/10.1073/pnas.0605965104): [lean4-fortunato2007](https://github.com/formal-network-science/lean4-fortunato2007)
 - [ ] Barber (2007), [Modularity and community detection in bipartite networks](https://doi.org/10.1103/PhysRevE.76.066102)
-- [ ] ★ Brandes et al. (2008), [On Modularity Clustering](https://doi.org/10.1109/TKDE.2007.190689)
+- [ ] ★ Brandes et al. (2008), [On Modularity Clustering](https://doi.org/10.1109/TKDE.2007.190689), partly covered by lean4-fortunato2007
 - [ ] Arenas, Fernández, Gómez (2008), [Analysis of the structure of complex networks at different resolution levels](https://doi.org/10.1088/1367-2630/10/5/053039)
 - [ ] Good, de Montjoye, Clauset (2010), [Performance of modularity maximization in practical contexts](https://doi.org/10.1103/PhysRevE.81.046106)
 - [ ] Traag, Van Dooren, Nesterov (2011), [Narrow scope for resolution-limit-free community detection](https://doi.org/10.1103/PhysRevE.84.016114)
@@ -126,7 +126,7 @@ The starred papers (★) are a shorter route through the field.
 
 - [ ] Rand (1971), [Objective Criteria for the Evaluation of Clustering Methods](https://doi.org/10.1080/01621459.1971.10482356)
 - [ ] ★ Hubert, Arabie (1985), [Comparing partitions](https://doi.org/10.1007/BF01908075)
-- [ ] Danon, Díaz-Guilera, Duch, Arenas (2005), [Comparing community structure identification](https://doi.org/10.1088/1742-5468/2005/09/p09008)
+- [ ] Danon, Díaz-Guilera, Duch, Arenas (2005), [Comparing community structure identification](https://doi.org/10.1088/1742-5468/2005/09/p09008), partly covered by lean4-fortunato2007
 - [ ] Meilă (2005), [Comparing clusterings: an axiomatic view](https://doi.org/10.1145/1102351.1102424)
 - [ ] ★ Meilă (2007), [Comparing clusterings—an information based distance](https://doi.org/10.1016/j.jmva.2006.11.013)
 - [ ] Lancichinetti, Fortunato (2009), [Community detection algorithms: A comparative analysis](https://doi.org/10.1103/PhysRevE.80.056117)
