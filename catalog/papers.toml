@@ -991,7 +991,7 @@ url = "https://doi.org/10.1103/PhysRevResearch.2.043271"
 kind = "theory+method"
 root = "Zhang2020"
 status = "formalized"
-commit = "e7805bafb482d9f612be9b1848ce2287a8f9c494"
+commit = "f749d84c63e411e7b3e24c82d7afe84363fb1093"
 builds_on = ["peixoto2017", "hastings1970"]
 uses = ["lean4-netsci-sbm"]
 
