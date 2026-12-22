@@ -744,7 +744,7 @@ url = "https://doi.org/10.1103/PhysRevE.83.016107"
 kind = "theory+method"
 root = "Karrer2011"
 status = "formalized"
-commit = "a525c2bf418cea7998a950dcf9999d381061d699"
+commit = "38f800130377a6dbd4a5bca9bdab9e0c257d70be"
 starred = true
 
 [[paper]]
@@ -758,8 +758,9 @@ url = "https://doi.org/10.1103/PhysRevE.85.056122"
 kind = "theory"
 root = "Peixoto2012"
 status = "formalized"
-commit = "a0437f9967f9b231ec98e89741437d7333886a88"
+commit = "3cc24a9f07591f6a3145a044a63b229dfe99e604"
 builds_on = ["karrer2011", "bickel2009"]
+uses = ["lean4-netsci-sbm"]
 
 [[paper]]
 id = "peixoto2019"
@@ -958,8 +959,9 @@ url = "https://doi.org/10.1103/PhysRevX.4.011047"
 kind = "theory+method"
 root = "Peixoto2014Hierarchical"
 status = "formalized"
-commit = "a5412882014ead2daedb890a1c133204de085853"
+commit = "07664fdbc4c9a03dac8d5cb7708e8127c15d6eb4"
 builds_on = ["peixoto2012", "peixoto2013"]
+uses = ["lean4-netsci-sbm"]
 starred = true
 
 [[paper]]
