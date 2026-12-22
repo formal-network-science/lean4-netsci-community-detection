@@ -33,16 +33,16 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | [2. Divisive, greedy and multilevel algorithms](#2-divisive-greedy-and-multilevel-algorithms) | 10 | 2 | 0 | 0 | 8 |
 | [3. Spectral and matrix methods](#3-spectral-and-matrix-methods) | 13 | 0 | 0 | 0 | 13 |
 | [4. Random walks, flow and compression](#4-random-walks-flow-and-compression) | 10 | 0 | 0 | 0 | 10 |
-| [5. Evaluation, comparison and goodness of fit](#5-evaluation-comparison-and-goodness-of-fit) | 22 | 0 | 0 | 1 | 21 |
-| [6. Connectivity and refinement](#6-connectivity-and-refinement) | 6 | 0 | 0 | 0 | 6 |
+| [5. Evaluation, comparison and goodness of fit](#5-evaluation-comparison-and-goodness-of-fit) | 23 | 0 | 0 | 1 | 22 |
+| [6. Connectivity and refinement](#6-connectivity-and-refinement) | 7 | 0 | 0 | 0 | 7 |
 | [7. Local and seeded communities](#7-local-and-seeded-communities) | 5 | 0 | 0 | 0 | 5 |
 | [8. Overlapping and multiscale communities](#8-overlapping-and-multiscale-communities) | 15 | 0 | 0 | 0 | 15 |
-| [9. Block models, degree correction and graph ensembles](#9-block-models-degree-correction-and-graph-ensembles) | 18 | 3 | 0 | 0 | 15 |
-| [10. Consensus and uncertain assignments](#10-consensus-and-uncertain-assignments) | 15 | 0 | 0 | 0 | 15 |
+| [9. Block models, degree correction and graph ensembles](#9-block-models-degree-correction-and-graph-ensembles) | 21 | 3 | 0 | 0 | 18 |
+| [10. Consensus and uncertain assignments](#10-consensus-and-uncertain-assignments) | 18 | 0 | 0 | 0 | 18 |
 | [11. Cores and dense subgraph clustering](#11-cores-and-dense-subgraph-clustering) | 5 | 0 | 0 | 0 | 5 |
 | [12. SBM resolution limits and nested model selection](#12-sbm-resolution-limits-and-nested-model-selection) | 10 | 3 | 0 | 0 | 7 |
 | [13. Block model inference algorithms](#13-block-model-inference-algorithms) | 10 | 0 | 0 | 0 | 10 |
-| **All** | **157** | **9** | **0** | **6** | **142** |
+| **All** | **165** | **9** | **0** | **6** | **150** |
 
 <!-- END catalog:summary -->
 
@@ -125,6 +125,7 @@ The starred papers (★) are a shorter route through the field.
 ### 5. Evaluation, comparison and goodness of fit
 
 - [ ] Rand (1971), [Objective Criteria for the Evaluation of Clustering Methods](https://doi.org/10.1080/01621459.1971.10482356)
+- [ ] Fowlkes, Mallows (1983), [A Method for Comparing Two Hierarchical Clusterings](https://doi.org/10.1080/01621459.1983.10478008)
 - [ ] ★ Hubert, Arabie (1985), [Comparing partitions](https://doi.org/10.1007/BF01908075)
 - [ ] Danon, Díaz-Guilera, Duch, Arenas (2005), [Comparing community structure identification](https://doi.org/10.1088/1742-5468/2005/09/p09008), partly covered by lean4-fortunato2007
 - [ ] Meilă (2005), [Comparing clusterings: an axiomatic view](https://doi.org/10.1145/1102351.1102424)
@@ -149,11 +150,12 @@ The starred papers (★) are a shorter route through the field.
 
 ### 6. Connectivity and refinement
 
+- [ ] Hartuv, Shamir (2000), [A clustering algorithm based on graph connectivity](https://doi.org/10.1016/S0020-0190(00)00142-3)
 - [ ] Flake, Tarjan, Tsioutsiouliklis (2004), [Graph Clustering and Minimum Cut Trees](https://doi.org/10.1080/15427951.2004.10129093)
 - [ ] ★ Park et al. (2024), [Well-connectedness and community detection](https://doi.org/10.1371/journal.pcsy.0000009)
 - [ ] Ramavarapu et al. (2024), [CM++ - A Meta-method for Well-Connected Community Detection](https://doi.org/10.21105/joss.06073)
 - [ ] Park et al. (2025), [Improved Community Detection Using Stochastic Block Models](https://doi.org/10.1007/978-3-031-82435-7_9)
-- [ ] Dindoost et al. (2025), [On the Optimization of Methods for Establishing Well-Connected Communities](https://arxiv.org/abs/2509.02590)
+- [ ] Dindoost et al. (2026), [On the Optimization of Methods for Establishing Well-Connected Communities](https://doi.org/10.1007/978-3-032-16719-4_4)
 - [ ] Vu-Le, Park, Chen, Warnow (2026), [Using stochastic block models for community detection](https://doi.org/10.1007/s41109-025-00747-2)
 
 ### 7. Local and seeded communities
@@ -184,9 +186,12 @@ The starred papers (★) are a shorter route through the field.
 
 ### 9. Block models, degree correction and graph ensembles
 
+- [ ] Lorrain, White (1971), [Structural equivalence of individuals in social networks](https://doi.org/10.1080/0022250X.1971.9989788)
+- [ ] White, Boorman, Breiger (1976), [Social Structure from Multiple Networks. I. Blockmodels of Roles and Positions](https://doi.org/10.1086/226141)
 - [x] ★ Holland, Laskey, Leinhardt (1983), [Stochastic blockmodels: First steps](https://doi.org/10.1016/0378-8733(83)90021-7): [lean4-holland1983](https://github.com/formal-network-science/lean4-holland1983)
 - [ ] Wang, Wong (1987), [Stochastic Blockmodels for Directed Graphs](https://doi.org/10.1080/01621459.1987.10478385)
 - [ ] ★ Snijders, Nowicki (1997), [Estimation and Prediction for Stochastic Blockmodels for Graphs with Latent Block Structure](https://doi.org/10.1007/s003579900004)
+- [ ] Nowicki, Snijders (2001), [Estimation and Prediction for Stochastic Blockstructures](https://doi.org/10.1198/016214501753208735)
 - [ ] Newman, Leicht (2007), [Mixture models and exploratory analysis in networks](https://doi.org/10.1073/pnas.0610537104)
 - [ ] ★ Airoldi, Blei, Fienberg, Xing (2008), [Mixed Membership Stochastic Blockmodels](https://www.jmlr.org/papers/v9/airoldi08a.html)
 - [ ] Bianconi (2009), [Entropy of network ensembles](https://doi.org/10.1103/PhysRevE.79.036114)
@@ -205,14 +210,17 @@ The starred papers (★) are a shorter route through the field.
 
 ### 10. Consensus and uncertain assignments
 
+- [ ] Křivánek, Morávek (1986), [NP-hard problems in hierarchical-tree clustering](https://doi.org/10.1007/BF00289116)
 - [ ] Strehl, Ghosh (2002), [Cluster Ensembles — A Knowledge Reuse Framework for Combining Multiple Partitions](https://www.jmlr.org/papers/v3/strehl02a.html)
 - [ ] ★ Bansal, Blum, Chawla (2004), [Correlation Clustering](https://doi.org/10.1023/B:MACH.0000033116.57574.95)
 - [ ] Filkov, Skiena (2004), [Integrating Microarray Data by Consensus Clustering](https://doi.org/10.1142/S0218213004001867)
 - [ ] Charikar, Guruswami, Wirth (2005), [Clustering with qualitative information](https://doi.org/10.1016/j.jcss.2004.10.012)
+- [ ] Topchy, Jain, Punch (2005), [Clustering ensembles: models of consensus and weak partitions](https://doi.org/10.1109/TPAMI.2005.237)
 - [ ] Demaine, Emanuel, Fiat, Immorlica (2006), [Correlation clustering in general weighted graphs](https://doi.org/10.1016/j.tcs.2006.05.008)
 - [ ] Gionis, Mannila, Tsaparas (2007), [Clustering aggregation](https://doi.org/10.1145/1217299.1217303)
 - [ ] Bonizzoni, Della Vedova, Dondi, Jiang (2008), [On the approximation of correlation clustering and consensus clustering](https://doi.org/10.1016/j.jcss.2007.06.024)
 - [ ] Goder, Filkov (2008), [Consensus Clustering Algorithms: Comparison and Refinement](https://doi.org/10.1137/1.9781611972887.11)
+- [ ] Ailon, Charikar, Newman (2008), [Aggregating inconsistent information: Ranking and clustering](https://doi.org/10.1145/1411509.1411513)
 - [ ] ★ Lancichinetti, Fortunato (2012), [Consensus clustering in complex networks](https://doi.org/10.1038/srep00336)
 - [ ] Tandon, Albeshri, Thayananthan, Alhalabi, Fortunato (2019), [Fast consensus clustering in complex networks](https://doi.org/10.1103/PhysRevE.99.042301)
 - [ ] Riolo, Newman (2020), [Consistency of community structure in complex networks](https://doi.org/10.1103/PhysRevE.101.052306)
