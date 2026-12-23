@@ -1456,8 +1456,9 @@ title = "The map equation"
 url = "https://doi.org/10.1140/epjst/e2010-01179-1"
 kind = "method"
 root = "Rosvall2009"
-status = "in-progress"
-builds_on = ["rosvall2008"]
+status = "formalized"
+commit = "4f4c9847f6e8fa4b4ca68892fda4ab1576fa8fdf"
+builds_on = ["delvenne2010"]
 
 [[paper]]
 id = "delvenne2010"
@@ -1469,8 +1470,11 @@ title = "Stability of graph communities across time scales"
 url = "https://doi.org/10.1073/pnas.0903215107"
 kind = "theory+method"
 root = "Delvenne2010"
-status = "todo"
+status = "partial"
 starred = true
+covered_by = [
+  { repo = "lean4-rosvall2009", what = "the modularity as the autocovariance of one step of a random walk on an undirected network (External.Delvenne2010.autocovariance_one_eq)" },
+]
 
 [[paper]]
 id = "rosvall2011"

@@ -33,7 +33,7 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | [1. Objectives and resolution](#1-objectives-and-resolution) | 50 | 1 | 0 | 5 | 44 |
 | [2. Divisive, greedy and multilevel algorithms](#2-divisive-greedy-and-multilevel-algorithms) | 19 | 2 | 0 | 0 | 17 |
 | [3. Spectral and matrix methods](#3-spectral-and-matrix-methods) | 33 | 0 | 0 | 0 | 33 |
-| [4. Random walks, flow and compression](#4-random-walks-flow-and-compression) | 14 | 0 | 1 | 0 | 13 |
+| [4. Random walks, flow and compression](#4-random-walks-flow-and-compression) | 14 | 1 | 0 | 1 | 12 |
 | [5. Evaluation, comparison and goodness of fit](#5-evaluation-comparison-and-goodness-of-fit) | 32 | 0 | 0 | 1 | 31 |
 | [6. Connectivity and refinement](#6-connectivity-and-refinement) | 8 | 0 | 0 | 0 | 8 |
 | [7. Local and seeded communities](#7-local-and-seeded-communities) | 16 | 0 | 0 | 0 | 16 |
@@ -46,7 +46,7 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | [14. Temporal and multilayer networks](#14-temporal-and-multilayer-networks) | 20 | 0 | 0 | 0 | 20 |
 | [15. Higher-order networks and hypergraphs](#15-higher-order-networks-and-hypergraphs) | 21 | 0 | 0 | 0 | 21 |
 | [16. Community search](#16-community-search) | 15 | 0 | 0 | 0 | 15 |
-| **All** | **337** | **9** | **1** | **6** | **321** |
+| **All** | **337** | **10** | **0** | **7** | **320** |
 
 <!-- END catalog:summary -->
 
@@ -180,8 +180,8 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Rosvall, Bergstrom (2007), [An information-theoretic framework for resolving community structure in complex networks](https://doi.org/10.1073/pnas.0611034104)
 - [ ] ★ Rosvall, Bergstrom (2008), [Maps of random walks on complex networks reveal community structure](https://doi.org/10.1073/pnas.0706851105)
 - [ ] van Dongen (2008), [Graph Clustering Via a Discrete Uncoupling Process](https://doi.org/10.1137/040608635)
-- [ ] Rosvall, Axelsson, Bergstrom (2009), [The map equation](https://doi.org/10.1140/epjst/e2010-01179-1), in progress
-- [ ] ★ Delvenne, Yaliraki, Barahona (2010), [Stability of graph communities across time scales](https://doi.org/10.1073/pnas.0903215107)
+- [x] Rosvall, Axelsson, Bergstrom (2009), [The map equation](https://doi.org/10.1140/epjst/e2010-01179-1): [lean4-rosvall2009](https://github.com/formal-network-science/lean4-rosvall2009)
+- [ ] ★ Delvenne, Yaliraki, Barahona (2010), [Stability of graph communities across time scales](https://doi.org/10.1073/pnas.0903215107), partly covered by lean4-rosvall2009
 - [ ] Rosvall, Bergstrom (2011), [Multilevel Compression of Random Walks on Networks Reveals Hierarchical Organization in Large Integrated Systems](https://doi.org/10.1371/journal.pone.0018209)
 - [ ] Schaub, Lambiotte, Barahona (2012), [Encoding dynamics for multiscale community detection: Markov time sweeping for the map equation](https://doi.org/10.1103/PhysRevE.86.026112)
 - [ ] Lambiotte, Rosvall (2012), [Ranking and clustering of nodes in networks with smart teleportation](https://doi.org/10.1103/PhysRevE.85.056107)
