@@ -33,16 +33,16 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | [2. Divisive, greedy and multilevel algorithms](#2-divisive-greedy-and-multilevel-algorithms) | 10 | 2 | 0 | 0 | 8 |
 | [3. Spectral and matrix methods](#3-spectral-and-matrix-methods) | 13 | 0 | 0 | 0 | 13 |
 | [4. Random walks, flow and compression](#4-random-walks-flow-and-compression) | 10 | 0 | 0 | 0 | 10 |
-| [5. Evaluation, comparison and goodness of fit](#5-evaluation-comparison-and-goodness-of-fit) | 23 | 0 | 0 | 1 | 22 |
+| [5. Evaluation, comparison and goodness of fit](#5-evaluation-comparison-and-goodness-of-fit) | 20 | 0 | 0 | 1 | 19 |
 | [6. Connectivity and refinement](#6-connectivity-and-refinement) | 7 | 0 | 0 | 0 | 7 |
 | [7. Local and seeded communities](#7-local-and-seeded-communities) | 5 | 0 | 0 | 0 | 5 |
 | [8. Overlapping and multiscale communities](#8-overlapping-and-multiscale-communities) | 15 | 0 | 0 | 0 | 15 |
 | [9. Block models, degree correction and graph ensembles](#9-block-models-degree-correction-and-graph-ensembles) | 21 | 3 | 0 | 0 | 18 |
-| [10. Consensus and uncertain assignments](#10-consensus-and-uncertain-assignments) | 18 | 0 | 0 | 0 | 18 |
+| [10. Consensus and uncertain assignments](#10-consensus-and-uncertain-assignments) | 17 | 0 | 0 | 0 | 17 |
 | [11. Cores and dense subgraph clustering](#11-cores-and-dense-subgraph-clustering) | 5 | 0 | 0 | 0 | 5 |
 | [12. SBM resolution limits and nested model selection](#12-sbm-resolution-limits-and-nested-model-selection) | 10 | 3 | 0 | 0 | 7 |
-| [13. Block model inference algorithms](#13-block-model-inference-algorithms) | 10 | 0 | 0 | 0 | 10 |
-| **All** | **165** | **9** | **0** | **6** | **150** |
+| [13. Block model inference algorithms](#13-block-model-inference-algorithms) | 9 | 0 | 0 | 0 | 9 |
+| **All** | **160** | **9** | **0** | **6** | **145** |
 
 <!-- END catalog:summary -->
 
@@ -132,18 +132,15 @@ The starred papers (★) are a shorter route through the field.
 - [ ] ★ Meilă (2007), [Comparing clusterings—an information based distance](https://doi.org/10.1016/j.jmva.2006.11.013)
 - [ ] Lancichinetti, Fortunato (2009), [Community detection algorithms: A comparative analysis](https://doi.org/10.1103/PhysRevE.80.056117)
 - [ ] Leskovec, Lang, Dasgupta, Mahoney (2009), [Community Structure in Large Networks: Natural Cluster Sizes and the Absence of Large Well-Defined Clusters](https://doi.org/10.1080/15427951.2009.10129177)
-- [ ] Vinh, Epps, Bailey (2009), [Information theoretic measures for clusterings comparison: is a correction for chance necessary?](https://doi.org/10.1145/1553374.1553511)
 - [ ] Vinh, Epps, Bailey (2010), [Information Theoretic Measures for Clusterings Comparison: Variants, Properties, Normalization and Correction for Chance](https://jmlr.org/papers/v11/vinh10a.html)
 - [ ] ★ Fortunato (2010), [Community detection in graphs](https://doi.org/10.1016/j.physrep.2009.11.002)
 - [ ] Hric, Darst, Fortunato (2014), [Community detection in networks: Structural communities versus ground truth](https://doi.org/10.1103/PhysRevE.90.062805)
 - [ ] Yang, Leskovec (2015), [Defining and evaluating network communities based on ground-truth](https://doi.org/10.1007/s10115-013-0693-z)
 - [ ] Fortunato, Hric (2016), [Community detection in networks: A user guide](https://doi.org/10.1016/j.physrep.2016.09.002)
-- [ ] Yang, Algesheimer, Tessone (2016), [A Comparative Analysis of Community Detection Algorithms on Artificial Networks](https://doi.org/10.1038/srep30750)
 - [ ] ★ Peel, Larremore, Clauset (2017), [The ground truth about metadata and community detection in networks](https://doi.org/10.1126/sciadv.1602548)
 - [ ] Gates, Wood, Hetrick, Ahn (2019), [Element-centric clustering comparison unifies overlaps and hierarchy](https://doi.org/10.1038/s41598-019-44892-y)
 - [ ] Newman, Cantwell, Young (2020), [Improved mutual information measure for clustering, classification, and community detection](https://doi.org/10.1103/PhysRevE.101.042304)
 - [ ] Gösgens, Tikhonov, Prokhorenkova (2021), [Systematic Analysis of Cluster Similarity Indices: How to Validate Validation Measures](https://proceedings.mlr.press/v139/gosgens21a.html)
-- [ ] Vaca-Ramírez, Peixoto (2022), [Systematic assessment of the quality of fit of the stochastic block model for empirical networks](https://doi.org/10.1103/PhysRevE.105.054311)
 - [ ] Fortunato, Newman (2022), [20 years of network community detection](https://doi.org/10.1038/s41567-022-01716-7)
 - [ ] Peixoto (2023), [Descriptive vs. Inferential Community Detection in Networks: Pitfalls, Myths and Half-Truths](https://doi.org/10.1017/9781009118897)
 - [ ] Karwa et al. (2024), [Monte Carlo goodness-of-fit tests for degree corrected and related stochastic blockmodels](https://doi.org/10.1093/jrsssb/qkad084)
@@ -219,7 +216,6 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Demaine, Emanuel, Fiat, Immorlica (2006), [Correlation clustering in general weighted graphs](https://doi.org/10.1016/j.tcs.2006.05.008)
 - [ ] Gionis, Mannila, Tsaparas (2007), [Clustering aggregation](https://doi.org/10.1145/1217299.1217303)
 - [ ] Bonizzoni, Della Vedova, Dondi, Jiang (2008), [On the approximation of correlation clustering and consensus clustering](https://doi.org/10.1016/j.jcss.2007.06.024)
-- [ ] Goder, Filkov (2008), [Consensus Clustering Algorithms: Comparison and Refinement](https://doi.org/10.1137/1.9781611972887.11)
 - [ ] Ailon, Charikar, Newman (2008), [Aggregating inconsistent information: Ranking and clustering](https://doi.org/10.1145/1411509.1411513)
 - [ ] ★ Lancichinetti, Fortunato (2012), [Consensus clustering in complex networks](https://doi.org/10.1038/srep00336)
 - [ ] Tandon, Albeshri, Thayananthan, Alhalabi, Fortunato (2019), [Fast consensus clustering in complex networks](https://doi.org/10.1103/PhysRevE.99.042301)
@@ -260,7 +256,6 @@ The starred papers (★) are a shorter route through the field.
 - [ ] McDaid, Murphy, Friel, Hurley (2013), [Improved Bayesian inference for the stochastic block model with application to large networks](https://doi.org/10.1016/j.csda.2012.10.021)
 - [ ] Peixoto (2014), [Efficient Monte Carlo and greedy heuristic for the inference of stochastic block models](https://doi.org/10.1103/PhysRevE.89.012804)
 - [ ] Zhang, Moore (2014), [Scalable detection of statistically significant communities and hierarchies, using message passing for modularity](https://doi.org/10.1073/pnas.1409770111)
-- [ ] Funke, Becker (2019), [Stochastic block models: A comparison of variants and inference methods](https://doi.org/10.1371/journal.pone.0215296)
 - [ ] Peixoto (2020), [Merge-split Markov chain Monte Carlo for community detection](https://doi.org/10.1103/PhysRevE.102.012305)
 
 <!-- END catalog:papers -->

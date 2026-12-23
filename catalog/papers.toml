@@ -863,21 +863,9 @@ root = "Leskovec2009"
 status = "todo"
 
 [[paper]]
-id = "vinh2009"
-family = 5
-order = 9
-authors = "Vinh, Epps, Bailey"
-year = "2009"
-title = "Information theoretic measures for clusterings comparison: is a correction for chance necessary?"
-url = "https://doi.org/10.1145/1553374.1553511"
-kind = "theory"
-root = "Vinh2009"
-status = "todo"
-
-[[paper]]
 id = "vinh2010"
 family = 5
-order = 10
+order = 9
 authors = "Vinh, Epps, Bailey"
 year = "2010"
 title = "Information Theoretic Measures for Clusterings Comparison: Variants, Properties, Normalization and Correction for Chance"
@@ -890,7 +878,7 @@ note = "Journal of Machine Learning Research 11 (2010), 2837-2854."
 [[paper]]
 id = "fortunato2010"
 family = 5
-order = 11
+order = 10
 authors = "Fortunato"
 year = "2010"
 title = "Community detection in graphs"
@@ -903,7 +891,7 @@ starred = true
 [[paper]]
 id = "hric2014"
 family = 5
-order = 12
+order = 11
 authors = "Hric, Darst, Fortunato"
 year = "2014"
 title = "Community detection in networks: Structural communities versus ground truth"
@@ -915,7 +903,7 @@ status = "todo"
 [[paper]]
 id = "yang2015"
 family = 5
-order = 13
+order = 12
 authors = "Yang, Leskovec"
 year = "2015"
 title = "Defining and evaluating network communities based on ground-truth"
@@ -927,7 +915,7 @@ status = "todo"
 [[paper]]
 id = "fortunato2016"
 family = 5
-order = 14
+order = 13
 authors = "Fortunato, Hric"
 year = "2016"
 title = "Community detection in networks: A user guide"
@@ -937,21 +925,9 @@ root = "Fortunato2016"
 status = "todo"
 
 [[paper]]
-id = "yang2016"
-family = 5
-order = 15
-authors = "Yang, Algesheimer, Tessone"
-year = "2016"
-title = "A Comparative Analysis of Community Detection Algorithms on Artificial Networks"
-url = "https://doi.org/10.1038/srep30750"
-kind = "empirical"
-root = "Yang2016"
-status = "todo"
-
-[[paper]]
 id = "peel2017"
 family = 5
-order = 16
+order = 14
 authors = "Peel, Larremore, Clauset"
 year = "2017"
 title = "The ground truth about metadata and community detection in networks"
@@ -964,7 +940,7 @@ starred = true
 [[paper]]
 id = "gates2019"
 family = 5
-order = 17
+order = 15
 authors = "Gates, Wood, Hetrick, Ahn"
 year = "2019"
 title = "Element-centric clustering comparison unifies overlaps and hierarchy"
@@ -976,7 +952,7 @@ status = "todo"
 [[paper]]
 id = "newman2020"
 family = 5
-order = 18
+order = 16
 authors = "Newman, Cantwell, Young"
 year = "2020"
 title = "Improved mutual information measure for clustering, classification, and community detection"
@@ -988,7 +964,7 @@ status = "todo"
 [[paper]]
 id = "gosgens2021"
 family = 5
-order = 19
+order = 17
 authors = "Gösgens, Tikhonov, Prokhorenkova"
 year = "2021"
 title = "Systematic Analysis of Cluster Similarity Indices: How to Validate Validation Measures"
@@ -999,21 +975,9 @@ status = "todo"
 note = "In the Proceedings of the 38th International Conference on Machine Learning (ICML 2021), PMLR 139, pp. 3799-3808."
 
 [[paper]]
-id = "vaca-ramirez2022"
-family = 5
-order = 20
-authors = "Vaca-Ramírez, Peixoto"
-year = "2022"
-title = "Systematic assessment of the quality of fit of the stochastic block model for empirical networks"
-url = "https://doi.org/10.1103/PhysRevE.105.054311"
-kind = "empirical"
-root = "VacaRamirez2022"
-status = "todo"
-
-[[paper]]
 id = "fortunato2022"
 family = 5
-order = 21
+order = 18
 authors = "Fortunato, Newman"
 year = "2022"
 title = "20 years of network community detection"
@@ -1025,7 +989,7 @@ status = "todo"
 [[paper]]
 id = "peixoto2023-descriptive"
 family = 5
-order = 22
+order = 19
 authors = "Peixoto"
 year = "2023"
 title = "Descriptive vs. Inferential Community Detection in Networks: Pitfalls, Myths and Half-Truths"
@@ -1037,7 +1001,7 @@ status = "todo"
 [[paper]]
 id = "karwa2024"
 family = 5
-order = 23
+order = 20
 authors = "Karwa et al."
 year = "2024"
 title = "Monte Carlo goodness-of-fit tests for degree corrected and related stochastic blockmodels"
@@ -1784,21 +1748,9 @@ root = "Bonizzoni2008"
 status = "todo"
 
 [[paper]]
-id = "goder2008"
-family = 10
-order = 10
-authors = "Goder, Filkov"
-year = "2008"
-title = "Consensus Clustering Algorithms: Comparison and Refinement"
-url = "https://doi.org/10.1137/1.9781611972887.11"
-kind = "empirical"
-root = "Goder2008"
-status = "todo"
-
-[[paper]]
 id = "ailon2008"
 family = 10
-order = 11
+order = 10
 authors = "Ailon, Charikar, Newman"
 year = "2008"
 title = "Aggregating inconsistent information: Ranking and clustering"
@@ -1810,7 +1762,7 @@ status = "todo"
 [[paper]]
 id = "lancichinetti2012"
 family = 10
-order = 12
+order = 11
 authors = "Lancichinetti, Fortunato"
 year = "2012"
 title = "Consensus clustering in complex networks"
@@ -1823,7 +1775,7 @@ starred = true
 [[paper]]
 id = "tandon2019"
 family = 10
-order = 13
+order = 12
 authors = "Tandon, Albeshri, Thayananthan, Alhalabi, Fortunato"
 year = "2019"
 title = "Fast consensus clustering in complex networks"
@@ -1835,7 +1787,7 @@ status = "todo"
 [[paper]]
 id = "riolo2020"
 family = 10
-order = 14
+order = 13
 authors = "Riolo, Newman"
 year = "2020"
 title = "Consistency of community structure in complex networks"
@@ -1847,7 +1799,7 @@ status = "todo"
 [[paper]]
 id = "peixoto2021"
 family = 10
-order = 15
+order = 14
 authors = "Peixoto"
 year = "2021"
 title = "Revealing Consensus and Dissensus between Network Partitions"
@@ -1859,7 +1811,7 @@ status = "todo"
 [[paper]]
 id = "kirkley2022"
 family = 10
-order = 16
+order = 15
 authors = "Kirkley, Newman"
 year = "2022"
 title = "Representative community divisions of networks"
@@ -1871,7 +1823,7 @@ status = "todo"
 [[paper]]
 id = "hussain2025"
 family = 10
-order = 17
+order = 16
 authors = "Hussain, Halappanavar, Chatterjee, Radicchi, Fortunato, Azad"
 year = "2025"
 title = "Parallel median consensus clustering in complex networks"
@@ -1883,7 +1835,7 @@ status = "todo"
 [[paper]]
 id = "cvc"
 family = 10
-order = 18
+order = 17
 short = "CVC"
 authors = "Vu-Le, Park, Chen, Lamy, Alessi, Harb, Chacko, Warnow"
 year = "2026"
@@ -1943,7 +1895,7 @@ authors = "Wedell, Park, Korobskiy, Warnow, Chacko"
 year = "2022"
 title = "Center–periphery structure in research communities"
 url = "https://doi.org/10.1162/qss_a_00184"
-kind = "empirical"
+kind = "method"
 root = "Wedell2022"
 status = "todo"
 
@@ -2199,21 +2151,9 @@ root = "Zhang2014"
 status = "todo"
 
 [[paper]]
-id = "funke2019-sbm"
-family = 13
-order = 9
-authors = "Funke, Becker"
-year = "2019"
-title = "Stochastic block models: A comparison of variants and inference methods"
-url = "https://doi.org/10.1371/journal.pone.0215296"
-kind = "empirical"
-root = "Funke2019Sbm"
-status = "todo"
-
-[[paper]]
 id = "peixoto2020-merge-split"
 family = 13
-order = 10
+order = 9
 authors = "Peixoto"
 year = "2020"
 title = "Merge-split Markov chain Monte Carlo for community detection"
