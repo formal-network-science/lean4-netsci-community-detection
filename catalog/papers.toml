@@ -1456,7 +1456,7 @@ title = "The map equation"
 url = "https://doi.org/10.1140/epjst/e2010-01179-1"
 kind = "method"
 root = "Rosvall2009"
-status = "todo"
+status = "in-progress"
 builds_on = ["rosvall2008"]
 
 [[paper]]
