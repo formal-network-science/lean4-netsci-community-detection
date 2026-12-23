@@ -30,23 +30,23 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Objectives and resolution](#1-objectives-and-resolution) | 49 | 1 | 0 | 5 | 43 |
-| [2. Divisive, greedy and multilevel algorithms](#2-divisive-greedy-and-multilevel-algorithms) | 17 | 2 | 0 | 0 | 15 |
-| [3. Spectral and matrix methods](#3-spectral-and-matrix-methods) | 28 | 0 | 0 | 0 | 28 |
+| [1. Objectives and resolution](#1-objectives-and-resolution) | 50 | 1 | 0 | 5 | 44 |
+| [2. Divisive, greedy and multilevel algorithms](#2-divisive-greedy-and-multilevel-algorithms) | 19 | 2 | 0 | 0 | 17 |
+| [3. Spectral and matrix methods](#3-spectral-and-matrix-methods) | 33 | 0 | 0 | 0 | 33 |
 | [4. Random walks, flow and compression](#4-random-walks-flow-and-compression) | 14 | 0 | 0 | 0 | 14 |
 | [5. Evaluation, comparison and goodness of fit](#5-evaluation-comparison-and-goodness-of-fit) | 32 | 0 | 0 | 1 | 31 |
-| [6. Connectivity and refinement](#6-connectivity-and-refinement) | 7 | 0 | 0 | 0 | 7 |
-| [7. Local and seeded communities](#7-local-and-seeded-communities) | 15 | 0 | 0 | 0 | 15 |
+| [6. Connectivity and refinement](#6-connectivity-and-refinement) | 8 | 0 | 0 | 0 | 8 |
+| [7. Local and seeded communities](#7-local-and-seeded-communities) | 16 | 0 | 0 | 0 | 16 |
 | [8. Overlapping and multiscale communities](#8-overlapping-and-multiscale-communities) | 18 | 0 | 0 | 0 | 18 |
-| [9. Block models, degree correction and graph ensembles](#9-block-models-degree-correction-and-graph-ensembles) | 32 | 3 | 0 | 0 | 29 |
-| [10. Consensus and uncertain assignments](#10-consensus-and-uncertain-assignments) | 28 | 0 | 0 | 0 | 28 |
+| [9. Block models, degree correction and graph ensembles](#9-block-models-degree-correction-and-graph-ensembles) | 35 | 3 | 0 | 0 | 32 |
+| [10. Consensus and uncertain assignments](#10-consensus-and-uncertain-assignments) | 29 | 0 | 0 | 0 | 29 |
 | [11. Cores and dense subgraph clustering](#11-cores-and-dense-subgraph-clustering) | 7 | 0 | 0 | 0 | 7 |
 | [12. SBM resolution limits and nested model selection](#12-sbm-resolution-limits-and-nested-model-selection) | 10 | 3 | 0 | 0 | 7 |
 | [13. Block model inference algorithms](#13-block-model-inference-algorithms) | 10 | 0 | 0 | 0 | 10 |
 | [14. Temporal and multilayer networks](#14-temporal-and-multilayer-networks) | 20 | 0 | 0 | 0 | 20 |
 | [15. Higher-order networks and hypergraphs](#15-higher-order-networks-and-hypergraphs) | 21 | 0 | 0 | 0 | 21 |
-| [16. Community search](#16-community-search) | 13 | 0 | 0 | 0 | 13 |
-| **All** | **321** | **9** | **0** | **6** | **306** |
+| [16. Community search](#16-community-search) | 15 | 0 | 0 | 0 | 15 |
+| **All** | **337** | **9** | **0** | **6** | **322** |
 
 <!-- END catalog:summary -->
 
@@ -85,6 +85,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Ackerman, Ben-David (2008), [Measures of Clustering Quality: A Working Set of Axioms for Clustering](https://proceedings.neurips.cc/paper_files/paper/2008/hash/beed13602b9b0e6ecb5b568ff5058f07-Abstract.html)
 - [ ] Agarwal, Kempe (2008), [Modularity-maximizing graph communities via mathematical programming](https://doi.org/10.1140/epjb/e2008-00425-1)
 - [ ] Leicht, Newman (2008), [Community Structure in Directed Networks](https://doi.org/10.1103/PhysRevLett.100.118703)
+- [ ] Li, Zhang, Wang, Zhang, Chen (2008), [Quantitative function for community detection](https://doi.org/10.1103/physreve.77.036109)
 - [ ] Noack (2009), [Modularity clustering is force-directed layout](https://doi.org/10.1103/PhysRevE.79.026102)
 - [ ] Good, de Montjoye, Clauset (2010), [Performance of modularity maximization in practical contexts](https://doi.org/10.1103/PhysRevE.81.046106)
 - [ ] Aloise, Cafieri, Caporossi, Hansen, Perron, Liberti (2010), [Column generation algorithms for exact modularity maximization in networks](https://doi.org/10.1103/PhysRevE.82.046112)
@@ -118,6 +119,8 @@ The starred papers (★) are a shorter route through the field.
 ### 2. Divisive, greedy and multilevel algorithms
 
 - [ ] Kernighan, Lin (1970), [An Efficient Heuristic Procedure for Partitioning Graphs](https://doi.org/10.1002/j.1538-7305.1970.tb01770.x)
+- [ ] Fiduccia, Mattheyses (1982), [A Linear-Time Heuristic for Improving Network Partitions](https://doi.org/10.1109/dac.1982.1585498)
+- [ ] Wei, Cheng (1991), [Ratio cut partitioning for hierarchical designs](https://doi.org/10.1109/43.87601)
 - [ ] Karypis, Kumar (1995), [Analysis of multilevel graph partitioning](https://doi.org/10.1145/224170.224229)
 - [ ] Karypis, Kumar (1998), [A Fast and High Quality Multilevel Scheme for Partitioning Irregular Graphs](https://doi.org/10.1137/s1064827595287997)
 - [ ] ★ Girvan, Newman (2002), [Community structure in social and biological networks](https://doi.org/10.1073/pnas.122653799)
@@ -137,8 +140,11 @@ The starred papers (★) are a shorter route through the field.
 
 ### 3. Spectral and matrix methods
 
+- [ ] Hall (1970), [An r-Dimensional Quadratic Placement Algorithm](https://doi.org/10.1287/mnsc.17.3.219)
+- [ ] Barnes, Hoffman (1984), [Partitioning, Spectra and Linear Programming](https://doi.org/10.1016/b978-0-12-566780-7.50007-6)
 - [ ] Pothen, Simon, Liou (1990), [Partitioning Sparse Matrices with Eigenvectors of Graphs](https://doi.org/10.1137/0611030)
 - [ ] Hagen, Kahng (1992), [New spectral methods for ratio cut partitioning and clustering](https://doi.org/10.1109/43.159993)
+- [ ] Chan, Schlag, Zien (1994), [Spectral K-way ratio-cut partitioning and clustering](https://doi.org/10.1109/43.310898)
 - [ ] Hendrickson, Leland (1995), [An Improved Spectral Graph Partitioning Algorithm for Mapping Parallel Computations](https://doi.org/10.1137/0916028)
 - [ ] Alpert, Kahng, Yao (1999), [Spectral partitioning with multiple eigenvectors](https://doi.org/10.1016/s0166-218x(98)00083-3)
 - [ ] ★ Shi, Malik (2000), [Normalized cuts and image segmentation](https://doi.org/10.1109/34.868688)
@@ -148,6 +154,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Ding, He, Zha, Gu, Simon (2001), [A min-max cut algorithm for graph partitioning and data clustering](https://doi.org/10.1109/icdm.2001.989507)
 - [ ] Yu, Shi (2003), [Multiclass spectral clustering](https://doi.org/10.1109/iccv.2003.1238361)
 - [ ] Kannan, Vempala, Vetta (2004), [On clusterings: Good, bad and spectral](https://doi.org/10.1145/990308.990313)
+- [ ] White, Smyth (2005), [A Spectral Clustering Approach To Finding Communities in Graphs](https://doi.org/10.1137/1.9781611972757.25)
 - [ ] ★ Newman (2006), [Modularity and community structure in networks](https://doi.org/10.1073/pnas.0601602103)
 - [ ] Newman (2006), [Finding community structure in networks using the eigenvectors of matrices](https://doi.org/10.1103/PhysRevE.74.036104)
 - [ ] von Luxburg (2007), [A tutorial on spectral clustering](https://doi.org/10.1007/s11222-007-9033-z)
@@ -164,6 +171,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Riolo, Newman (2014), [First-principles multiway spectral partitioning of graphs](https://doi.org/10.1093/comnet/cnt021)
 - [ ] Bolla, Bullins, Chaturapruek, Chen, Friedl (2015), [Spectral properties of modularity matrices](https://doi.org/10.1016/j.laa.2014.10.039)
 - [ ] Kolev, Mehlhorn (2016), [A note on spectral clustering](https://doi.org/10.4230/LIPIcs.ESA.2016.57)
+- [ ] Rohe, Qin, Yu (2016), [Co-clustering directed graphs to discover asymmetries and directional communities](https://doi.org/10.1073/pnas.1525793113)
 - [ ] Le, Levina (2022), [Estimating the number of communities by spectral methods](https://doi.org/10.1214/21-EJS1971)
 
 ### 4. Random walks, flow and compression
@@ -220,6 +228,7 @@ The starred papers (★) are a shorter route through the field.
 
 ### 6. Connectivity and refinement
 
+- [ ] Wu, Leahy (1993), [An optimal graph theoretic approach to data clustering: theory and its application to image segmentation](https://doi.org/10.1109/34.244673)
 - [ ] Hartuv, Shamir (2000), [A clustering algorithm based on graph connectivity](https://doi.org/10.1016/S0020-0190(00)00142-3)
 - [ ] Flake, Tarjan, Tsioutsiouliklis (2004), [Graph Clustering and Minimum Cut Trees](https://doi.org/10.1080/15427951.2004.10129093)
 - [ ] ★ Park et al. (2024), [Well-connectedness and community detection](https://doi.org/10.1371/journal.pcsy.0000009)
@@ -234,6 +243,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] ★ Andersen, Chung, Lang (2006), [Local Graph Partitioning using PageRank Vectors](https://doi.org/10.1109/FOCS.2006.44)
 - [ ] Andersen, Lang (2006), [Communities from seed sets](https://doi.org/10.1145/1135777.1135814)
 - [ ] Andersen, Chung (2007), [Detecting sharp drops in PageRank and a simplified local partitioning algorithm](https://doi.org/10.1007/978-3-540-72504-6_1)
+- [ ] Xu, Yuruk, Feng, Schweiger (2007), [SCAN: a structural clustering algorithm for networks](https://doi.org/10.1145/1281192.1281280)
 - [ ] Andersen, Peres (2009), [Finding Sparse Cuts Locally Using Evolving Sets](https://doi.org/10.1145/1536414.1536449)
 - [ ] Chung (2009), [A Local Graph Partitioning Algorithm Using Heat Kernel Pagerank](https://doi.org/10.1080/15427951.2009.10390643)
 - [ ] Gleich, Seshadhri (2012), [Vertex neighborhoods, low conductance cuts, and good seeds for local community methods](https://doi.org/10.1145/2339530.2339628)
@@ -270,10 +280,12 @@ The starred papers (★) are a shorter route through the field.
 ### 9. Block models, degree correction and graph ensembles
 
 - [ ] Lorrain, White (1971), [Structural equivalence of individuals in social networks](https://doi.org/10.1080/0022250X.1971.9989788)
+- [ ] Breiger, Boorman, Arabie (1975), [An algorithm for clustering relational data with applications to social network analysis and comparison with multidimensional scaling](https://doi.org/10.1016/0022-2496(75)90028-0)
 - [ ] White, Boorman, Breiger (1976), [Social Structure from Multiple Networks. I. Blockmodels of Roles and Positions](https://doi.org/10.1086/226141)
 - [ ] Fienberg, Wasserman (1981), [Categorical Data Analysis of Single Sociometric Relations](https://doi.org/10.2307/270741)
 - [x] ★ Holland, Laskey, Leinhardt (1983), [Stochastic blockmodels: First steps](https://doi.org/10.1016/0378-8733(83)90021-7): [lean4-holland1983](https://github.com/formal-network-science/lean4-holland1983)
 - [ ] Wang, Wong (1987), [Stochastic Blockmodels for Directed Graphs](https://doi.org/10.1080/01621459.1987.10478385)
+- [ ] Wasserman, Anderson (1987), [Stochastic a posteriori blockmodels: Construction and assessment](https://doi.org/10.1016/0378-8733(87)90015-3)
 - [ ] ★ Snijders, Nowicki (1997), [Estimation and Prediction for Stochastic Blockmodels for Graphs with Latent Block Structure](https://doi.org/10.1007/s003579900004)
 - [ ] Nowicki, Snijders (2001), [Estimation and Prediction for Stochastic Blockstructures](https://doi.org/10.1198/016214501753208735)
 - [ ] Newman, Leicht (2007), [Mixture models and exploratory analysis in networks](https://doi.org/10.1073/pnas.0610537104)
@@ -294,6 +306,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Peixoto (2018), [Nonparametric weighted stochastic block models](https://doi.org/10.1103/PhysRevE.97.012306)
 - [ ] Peixoto (2018), [Reconstructing Networks with Unknown and Heterogeneous Errors](https://doi.org/10.1103/PhysRevX.8.041011)
 - [ ] Young, St-Onge, Desrosiers, Dubé (2018), [Universality of the stochastic block model](https://doi.org/10.1103/PhysRevE.98.032309)
+- [ ] Sengupta, Chen (2018), [A Block Model for Node Popularity in Networks with Community Structure](https://doi.org/10.1111/rssb.12245)
 - [ ] Peixoto (2019), [Bayesian Stochastic Blockmodeling](https://doi.org/10.1002/9781119483298.ch11)
 - [ ] Lee, Wilkinson (2019), [A review of stochastic block models and extensions for graph clustering](https://doi.org/10.1007/s41109-019-0232-2)
 - [ ] Peixoto (2020), [Latent Poisson models for networks with heterogeneous density](https://doi.org/10.1103/PhysRevE.102.012309)
@@ -316,6 +329,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Gionis, Mannila, Tsaparas (2007), [Clustering aggregation](https://doi.org/10.1145/1217299.1217303)
 - [ ] Bonizzoni, Della Vedova, Dondi, Jiang (2008), [On the approximation of correlation clustering and consensus clustering](https://doi.org/10.1016/j.jcss.2007.06.024)
 - [ ] Ailon, Charikar, Newman (2008), [Aggregating inconsistent information: Ranking and clustering](https://doi.org/10.1145/1411509.1411513)
+- [ ] van Zuylen, Williamson (2009), [Deterministic Pivoting Algorithms for Constrained Ranking and Clustering Problems](https://doi.org/10.1287/moor.1090.0385)
 - [ ] Mathieu, Schudy (2010), [Correlation Clustering with Noisy Input](https://doi.org/10.1137/1.9781611973075.58)
 - [ ] ★ Lancichinetti, Fortunato (2012), [Consensus clustering in complex networks](https://doi.org/10.1038/srep00336)
 - [ ] Chawla, Makarychev, Schramm, Yaroslavtsev (2015), [Near Optimal LP Rounding Algorithm for Correlation Clustering on Complete and Complete k-partite Graphs](https://doi.org/10.1145/2746539.2746604)
@@ -424,11 +438,13 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Cui, Xiao, Wang, Lu, Wang (2013), [Online search of overlapping communities](https://doi.org/10.1145/2463676.2463722)
 - [ ] Huang, Cheng, Qin, Tian, Yu (2014), [Querying k-truss community in large and dynamic graphs](https://doi.org/10.1145/2588555.2610495)
 - [ ] Kloumann, Kleinberg (2014), [Community membership identification from small seed sets](https://doi.org/10.1145/2623330.2623621)
+- [ ] Cui, Xiao, Wang, Wang (2014), [Local search of communities in large graphs](https://doi.org/10.1145/2588555.2612179)
 - [ ] Huang, Lakshmanan, Yu, Cheng (2015), [Approximate closest community search in networks](https://doi.org/10.14778/2856318.2856323)
 - [ ] Li, Qin, Yu, Mao (2015), [Influential community search in large networks](https://doi.org/10.14778/2735479.2735484)
 - [ ] Ruchansky, Bonchi, García-Soriano, Gullo, Kourtellis (2015), [The Minimum Wiener Connector Problem](https://doi.org/10.1145/2723372.2749449)
 - [ ] Wu, Jin, Li, Zhang (2015), [Robust Local Community Detection: On Free Rider Effect and Its Elimination](https://doi.org/10.14778/2752939.2752948)
 - [ ] Barbieri, Bonchi, Galimberti, Gullo (2015), [Efficient and effective community search](https://doi.org/10.1007/s10618-015-0422-1)
+- [ ] Chang, Lin, Qin, Yu, Zhang (2015), [Index-based Optimal Algorithms for Computing Steiner Components with Maximum Connectivity](https://doi.org/10.1145/2723372.2746486)
 - [ ] Fang, Cheng, Luo, Hu (2016), [Effective community search for large attributed graphs](https://doi.org/10.14778/2994509.2994538)
 - [ ] Hu, Wu, Cheng, Luo, Fang (2016), [Querying Minimal Steiner Maximum-Connected Subgraphs in Large Graphs](https://doi.org/10.1145/2983323.2983748)
 
