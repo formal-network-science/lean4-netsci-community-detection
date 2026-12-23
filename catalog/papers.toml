@@ -455,9 +455,22 @@ status = "todo"
 note = "In Algorithms and Computation (ISAAC 2011), pp. 435-444."
 
 [[paper]]
-id = "bagrow2012"
+id = "dinh2011"
 family = 1
 order = 28
+authors = "Dinh, Thai"
+year = "2011"
+title = "Finding community structure with performance guarantees in scale-free networks"
+url = "https://doi.org/10.1109/passat/socialcom.2011.185"
+kind = "theory+algorithm"
+root = "Dinh2011"
+status = "todo"
+note = "In the 2011 IEEE Third International Conference on Privacy, Security, Risk and Trust and IEEE Third International Conference on Social Computing (PASSAT/SocialCom 2011), pp. 888-891."
+
+[[paper]]
+id = "bagrow2012"
+family = 1
+order = 29
 authors = "Bagrow"
 year = "2012"
 title = "Communities and bottlenecks: Trees and treelike networks have high modularity"
@@ -469,7 +482,7 @@ status = "todo"
 [[paper]]
 id = "dasgupta2013"
 family = 1
-order = 29
+order = 30
 authors = "DasGupta, Desai"
 year = "2013"
 title = "On the complexity of Newman’s community finding approach for biological and social networks"
@@ -481,7 +494,7 @@ status = "todo"
 [[paper]]
 id = "traag2013"
 family = 1
-order = 30
+order = 31
 authors = "Traag, Krings, Van Dooren"
 year = "2013"
 title = "Significant Scales in Community Structure"
@@ -493,7 +506,7 @@ status = "todo"
 [[paper]]
 id = "van-laarhoven2014"
 family = 1
-order = 31
+order = 32
 authors = "van Laarhoven, Marchiori"
 year = "2014"
 title = "Axioms for graph clustering quality functions"
@@ -505,7 +518,7 @@ status = "todo"
 [[paper]]
 id = "dinh2015"
 family = 1
-order = 32
+order = 33
 authors = "Dinh, Li, Thai"
 year = "2015"
 title = "Network Clustering via Maximizing Modularity: Approximation Algorithms and Theoretical Limits"
@@ -517,7 +530,7 @@ status = "todo"
 [[paper]]
 id = "traag2015-detecting"
 family = 1
-order = 33
+order = 34
 authors = "Traag, Aldecoa, Delvenne"
 year = "2015"
 title = "Detecting communities using asymptotical surprise"
@@ -527,9 +540,21 @@ root = "Traag2015Detecting"
 status = "todo"
 
 [[paper]]
+id = "dinh2015-optimal"
+family = 1
+order = 35
+authors = "Dinh, Thai"
+year = "2015"
+title = "Toward Optimal Community Detection: From Trees to General Weighted Networks"
+url = "https://doi.org/10.1080/15427951.2014.950875"
+kind = "theory+algorithm"
+root = "Dinh2015Optimal"
+status = "todo"
+
+[[paper]]
 id = "newman2016"
 family = 1
-order = 34
+order = 36
 authors = "Newman"
 year = "2016"
 title = "Equivalence between modularity optimization and maximum likelihood methods for community detection"
@@ -541,7 +566,7 @@ status = "todo"
 [[paper]]
 id = "zhang2016-community"
 family = 1
-order = 35
+order = 37
 authors = "Zhang, Moore, Newman"
 year = "2016"
 title = "Community detection in networks with unequal groups"
@@ -553,7 +578,7 @@ status = "todo"
 [[paper]]
 id = "browet2018"
 family = 1
-order = 36
+order = 38
 authors = "Browet, Hendrickx, Sarlette"
 year = "2018"
 title = "Incompatibility Boundaries for Properties of Community Partitions"
@@ -565,7 +590,7 @@ status = "todo"
 [[paper]]
 id = "boyd2019"
 family = 1
-order = 37
+order = 39
 authors = "Boyd, Porter, Bertozzi"
 year = "2019"
 title = "Stochastic Block Models are a Discrete Surface Tension"
@@ -577,7 +602,7 @@ status = "todo"
 [[paper]]
 id = "meeks2019"
 family = 1
-order = 38
+order = 40
 authors = "Meeks, Skerman"
 year = "2019"
 title = "The Parameterised Complexity of Computing the Maximum Modularity of a Graph"
@@ -589,7 +614,7 @@ status = "todo"
 [[paper]]
 id = "mcdiarmid2021"
 family = 1
-order = 39
+order = 41
 authors = "McDiarmid, Skerman"
 year = "2021"
 title = "Modularity and partially observed graphs"
@@ -601,7 +626,7 @@ status = "todo"
 [[paper]]
 id = "klimm2022"
 family = 1
-order = 40
+order = 42
 authors = "Klimm, Jones, Schaub"
 year = "2022"
 title = "Modularity Maximization for Graphons"
@@ -613,7 +638,7 @@ status = "todo"
 [[paper]]
 id = "lason2022"
 family = 1
-order = 41
+order = 43
 authors = "Lasoń, Sulkowska"
 year = "2022"
 title = "Modularity of minor-free graphs"
@@ -625,7 +650,7 @@ status = "todo"
 [[paper]]
 id = "peixoto2023"
 family = 1
-order = 42
+order = 44
 authors = "Peixoto, Kirkley"
 year = "2023"
 title = "Implicit models, latent compression, intrinsic biases, and cheap lunches in community detection"
@@ -637,7 +662,7 @@ status = "todo"
 [[paper]]
 id = "gosgens2023"
 family = 1
-order = 43
+order = 45
 authors = "Gösgens, van der Hofstad, Litvak"
 year = "2023"
 title = "The Hyperspherical Geometry of Community Detection: Modularity as a Distance"
@@ -649,7 +674,7 @@ status = "todo"
 [[paper]]
 id = "sukeda2023"
 family = 1
-order = 44
+order = 46
 authors = "Sukeda, Miyauchi, Takeda"
 year = "2023"
 title = "A study on modularity density maximization: Column generation acceleration and computational complexity analysis"
@@ -661,7 +686,7 @@ status = "todo"
 [[paper]]
 id = "bayan"
 family = 1
-order = 45
+order = 47
 short = "Bayan"
 authors = "Aref, Mostajabdaveh, Chheda"
 year = "2024"
@@ -674,7 +699,7 @@ status = "todo"
 [[paper]]
 id = "gosgens2024"
 family = 1
-order = 46
+order = 48
 authors = "Gösgens, van der Hofstad, Litvak"
 year = "2024"
 title = "The Projection Method: a Unified Formalism for Community Detection"
@@ -686,7 +711,7 @@ status = "todo"
 [[paper]]
 id = "mcdiarmid2026"
 family = 1
-order = 47
+order = 49
 authors = "McDiarmid, Skerman"
 year = "2026"
 title = "On graphs with modularity zero or near-zero"
@@ -712,9 +737,34 @@ root = "Kernighan1970"
 status = "todo"
 
 [[paper]]
-id = "girvan2002"
+id = "karypis1995"
 family = 2
 order = 2
+authors = "Karypis, Kumar"
+year = "1995"
+title = "Analysis of multilevel graph partitioning"
+url = "https://doi.org/10.1145/224170.224229"
+kind = "theory"
+root = "Karypis1995"
+status = "todo"
+note = "In the 1995 ACM/IEEE Conference on Supercomputing (SC 1995), article 29."
+
+[[paper]]
+id = "karypis1998"
+family = 2
+order = 3
+authors = "Karypis, Kumar"
+year = "1998"
+title = "A Fast and High Quality Multilevel Scheme for Partitioning Irregular Graphs"
+url = "https://doi.org/10.1137/s1064827595287997"
+kind = "method"
+root = "Karypis1998"
+status = "todo"
+
+[[paper]]
+id = "girvan2002"
+family = 2
+order = 4
 authors = "Girvan, Newman"
 year = "2002"
 title = "Community structure in social and biological networks"
@@ -727,7 +777,7 @@ starred = true
 [[paper]]
 id = "clauset2004"
 family = 2
-order = 3
+order = 5
 authors = "Clauset, Newman, Moore"
 year = "2004"
 title = "Finding community structure in very large networks"
@@ -739,7 +789,7 @@ status = "todo"
 [[paper]]
 id = "newman2004-fast"
 family = 2
-order = 4
+order = 6
 authors = "Newman"
 year = "2004"
 title = "Fast algorithm for detecting community structure in networks"
@@ -751,7 +801,7 @@ status = "todo"
 [[paper]]
 id = "duch2005"
 family = 2
-order = 5
+order = 7
 authors = "Duch, Arenas"
 year = "2005"
 title = "Community detection in complex networks using extremal optimization"
@@ -763,7 +813,7 @@ status = "todo"
 [[paper]]
 id = "lpa"
 family = 2
-order = 6
+order = 8
 short = "LPA"
 authors = "Raghavan, Albert, Kumara"
 year = "2007"
@@ -776,7 +826,7 @@ status = "todo"
 [[paper]]
 id = "louvain"
 family = 2
-order = 7
+order = 9
 short = "Louvain"
 authors = "Blondel, Guillaume, Lambiotte, Lefebvre"
 year = "2008"
@@ -791,7 +841,7 @@ starred = true
 [[paper]]
 id = "tibely2008"
 family = 2
-order = 8
+order = 10
 authors = "Tibély, Kertész"
 year = "2008"
 title = "On the equivalence of the label propagation method of community detection and a Potts model approach"
@@ -803,7 +853,7 @@ status = "todo"
 [[paper]]
 id = "barber2009"
 family = 2
-order = 9
+order = 11
 authors = "Barber, Clark"
 year = "2009"
 title = "Detecting network communities by propagating labels under constraints"
@@ -815,7 +865,7 @@ status = "todo"
 [[paper]]
 id = "cordasco2010"
 family = 2
-order = 10
+order = 12
 authors = "Cordasco, Gargano"
 year = "2010"
 title = "Community detection via semi-synchronous label propagation algorithms"
@@ -828,7 +878,7 @@ note = "In the 2010 IEEE International Workshop on Business Applications of Soci
 [[paper]]
 id = "kothapalli2013"
 family = 2
-order = 11
+order = 13
 authors = "Kothapalli, Pemmaraju, Sardeshmukh"
 year = "2013"
 title = "On the Analysis of a Label Propagation Algorithm for Community Detection"
@@ -841,7 +891,7 @@ note = "In Distributed Computing and Networking (ICDCN 2013), pp. 255-269."
 [[paper]]
 id = "slm"
 family = 2
-order = 12
+order = 14
 short = "SLM"
 authors = "Waltman, van Eck"
 year = "2013"
@@ -854,7 +904,7 @@ status = "todo"
 [[paper]]
 id = "traag2015-faster"
 family = 2
-order = 13
+order = 15
 authors = "Traag"
 year = "2015"
 title = "Faster unfolding of communities: Speeding up the Louvain algorithm"
@@ -866,7 +916,7 @@ status = "todo"
 [[paper]]
 id = "leiden"
 family = 2
-order = 14
+order = 16
 short = "Leiden"
 authors = "Traag, Waltman, van Eck"
 year = "2019"
@@ -881,7 +931,7 @@ starred = true
 [[paper]]
 id = "traag2023"
 family = 2
-order = 15
+order = 17
 authors = "Traag, Šubelj"
 year = "2023"
 title = "Large network community detection by fast label propagation"
@@ -931,9 +981,21 @@ root = "Hendrickson1995"
 status = "todo"
 
 [[paper]]
-id = "ncut"
+id = "alpert1999"
 family = 3
 order = 4
+authors = "Alpert, Kahng, Yao"
+year = "1999"
+title = "Spectral partitioning with multiple eigenvectors"
+url = "https://doi.org/10.1016/s0166-218x(98)00083-3"
+kind = "method"
+root = "Alpert1999"
+status = "todo"
+
+[[paper]]
+id = "ncut"
+family = 3
+order = 5
 short = "Ncut"
 authors = "Shi, Malik"
 year = "2000"
@@ -947,7 +1009,7 @@ starred = true
 [[paper]]
 id = "ng2001"
 family = 3
-order = 5
+order = 6
 authors = "Ng, Jordan, Weiss"
 year = "2001"
 title = "On Spectral Clustering: Analysis and an algorithm"
@@ -960,7 +1022,7 @@ note = "In Advances in Neural Information Processing Systems 14 (NIPS 2001), pp.
 [[paper]]
 id = "meila2001"
 family = 3
-order = 6
+order = 7
 authors = "Meilă, Shi"
 year = "2001"
 title = "A random walks view of spectral segmentation"
@@ -973,7 +1035,7 @@ note = "In the Eighth International Workshop on Artificial Intelligence and Stat
 [[paper]]
 id = "zha2001"
 family = 3
-order = 7
+order = 8
 authors = "Zha, He, Ding, Simon, Gu"
 year = "2001"
 title = "Bipartite graph partitioning and data clustering"
@@ -984,9 +1046,35 @@ status = "todo"
 note = "In the Tenth International Conference on Information and Knowledge Management (CIKM 2001), pp. 25-32."
 
 [[paper]]
+id = "ding2001"
+family = 3
+order = 9
+authors = "Ding, He, Zha, Gu, Simon"
+year = "2001"
+title = "A min-max cut algorithm for graph partitioning and data clustering"
+url = "https://doi.org/10.1109/icdm.2001.989507"
+kind = "theory+algorithm"
+root = "Ding2001"
+status = "todo"
+note = "In the 2001 IEEE International Conference on Data Mining (ICDM 2001), pp. 107-114."
+
+[[paper]]
+id = "yu2003"
+family = 3
+order = 10
+authors = "Yu, Shi"
+year = "2003"
+title = "Multiclass spectral clustering"
+url = "https://doi.org/10.1109/iccv.2003.1238361"
+kind = "theory+algorithm"
+root = "Yu2003"
+status = "todo"
+note = "In the 9th IEEE International Conference on Computer Vision (ICCV 2003), pp. 313-319."
+
+[[paper]]
 id = "kannan2004"
 family = 3
-order = 8
+order = 11
 authors = "Kannan, Vempala, Vetta"
 year = "2004"
 title = "On clusterings: Good, bad and spectral"
@@ -998,7 +1086,7 @@ status = "todo"
 [[paper]]
 id = "newman2006"
 family = 3
-order = 9
+order = 12
 authors = "Newman"
 year = "2006"
 title = "Modularity and community structure in networks"
@@ -1011,7 +1099,7 @@ starred = true
 [[paper]]
 id = "newman2006-eigenvectors"
 family = 3
-order = 10
+order = 13
 authors = "Newman"
 year = "2006"
 title = "Finding community structure in networks using the eigenvectors of matrices"
@@ -1023,7 +1111,7 @@ status = "todo"
 [[paper]]
 id = "von-luxburg2007"
 family = 3
-order = 11
+order = 14
 authors = "von Luxburg"
 year = "2007"
 title = "A tutorial on spectral clustering"
@@ -1035,7 +1123,7 @@ status = "todo"
 [[paper]]
 id = "dhillon2007"
 family = 3
-order = 12
+order = 15
 authors = "Dhillon, Guan, Kulis"
 year = "2007"
 title = "Weighted Graph Cuts without Eigenvectors: A Multilevel Approach"
@@ -1047,7 +1135,7 @@ status = "todo"
 [[paper]]
 id = "van-mieghem2010"
 family = 3
-order = 13
+order = 16
 authors = "Van Mieghem, Ge, Schumm, Trajanovski, Wang"
 year = "2010"
 title = "Spectral graph analysis of modularity and assortativity"
@@ -1059,7 +1147,7 @@ status = "todo"
 [[paper]]
 id = "makarychev2012"
 family = 3
-order = 14
+order = 17
 authors = "Makarychev, Makarychev, Vijayaraghavan"
 year = "2012"
 title = "Approximation algorithms for semi-random partitioning problems"
@@ -1072,7 +1160,7 @@ note = "In the 44th Annual ACM Symposium on Theory of Computing (STOC 2012), pp.
 [[paper]]
 id = "krzakala2013"
 family = 3
-order = 15
+order = 18
 authors = "Krzakala et al."
 year = "2013"
 title = "Spectral redemption in clustering sparse networks"
@@ -1085,7 +1173,7 @@ starred = true
 [[paper]]
 id = "newman2013"
 family = 3
-order = 16
+order = 19
 authors = "Newman"
 year = "2013"
 title = "Spectral methods for community detection and graph partitioning"
@@ -1097,7 +1185,7 @@ status = "todo"
 [[paper]]
 id = "newman2013-community"
 family = 3
-order = 17
+order = 20
 authors = "Newman"
 year = "2013"
 title = "Community detection and graph partitioning"
@@ -1109,7 +1197,7 @@ status = "todo"
 [[paper]]
 id = "saade2014"
 family = 3
-order = 18
+order = 21
 authors = "Saade, Krzakala, Zdeborová"
 year = "2014"
 title = "Spectral Clustering of Graphs with the Bethe Hessian"
@@ -1122,7 +1210,7 @@ note = "In Advances in Neural Information Processing Systems 27 (NIPS 2014), pp.
 [[paper]]
 id = "fasino2014"
 family = 3
-order = 19
+order = 22
 authors = "Fasino, Tudisco"
 year = "2014"
 title = "An algebraic analysis of the graph modularity"
@@ -1134,7 +1222,7 @@ status = "todo"
 [[paper]]
 id = "oveis-gharan2014"
 family = 3
-order = 20
+order = 23
 authors = "Gharan, Trevisan"
 year = "2014"
 title = "Partitioning into Expanders"
@@ -1147,7 +1235,7 @@ note = "In the Twenty-Fifth Annual ACM-SIAM Symposium on Discrete Algorithms (SO
 [[paper]]
 id = "majstorovic2014"
 family = 3
-order = 21
+order = 24
 authors = "Majstorovic, Stevanovic"
 year = "2014"
 title = "A note on graphs whose largest eigenvalue of the modularity matrix equals zero"
@@ -1159,7 +1247,7 @@ status = "todo"
 [[paper]]
 id = "riolo2014"
 family = 3
-order = 22
+order = 25
 authors = "Riolo, Newman"
 year = "2014"
 title = "First-principles multiway spectral partitioning of graphs"
@@ -1169,9 +1257,21 @@ root = "Riolo2014"
 status = "todo"
 
 [[paper]]
+id = "bolla2015"
+family = 3
+order = 26
+authors = "Bolla, Bullins, Chaturapruek, Chen, Friedl"
+year = "2015"
+title = "Spectral properties of modularity matrices"
+url = "https://doi.org/10.1016/j.laa.2014.10.039"
+kind = "theory"
+root = "Bolla2015"
+status = "todo"
+
+[[paper]]
 id = "kolev2016"
 family = 3
-order = 23
+order = 27
 authors = "Kolev, Mehlhorn"
 year = "2016"
 title = "A note on spectral clustering"
@@ -1184,7 +1284,7 @@ note = "In the 24th Annual European Symposium on Algorithms (ESA 2016), pp. 57:1
 [[paper]]
 id = "le2022"
 family = 3
-order = 24
+order = 28
 authors = "Le, Levina"
 year = "2022"
 title = "Estimating the number of communities by spectral methods"
@@ -1426,9 +1526,21 @@ status = "todo"
 note = "Technical Report INS-R0012, Centrum voor Wiskunde en Informatica."
 
 [[paper]]
-id = "danon2005"
+id = "gusfield2002"
 family = 5
 order = 5
+authors = "Gusfield"
+year = "2002"
+title = "Partition-distance: A problem and class of perfect graphs arising in clustering"
+url = "https://doi.org/10.1016/s0020-0190(01)00263-0"
+kind = "theory+algorithm"
+root = "Gusfield2002"
+status = "todo"
+
+[[paper]]
+id = "danon2005"
+family = 5
+order = 6
 authors = "Danon, Díaz-Guilera, Duch, Arenas"
 year = "2005"
 title = "Comparing community structure identification"
@@ -1443,7 +1555,7 @@ covered_by = [
 [[paper]]
 id = "meila2005"
 family = 5
-order = 6
+order = 7
 authors = "Meilă"
 year = "2005"
 title = "Comparing clusterings: an axiomatic view"
@@ -1455,7 +1567,7 @@ status = "todo"
 [[paper]]
 id = "meila2007"
 family = 5
-order = 7
+order = 8
 authors = "Meilă"
 year = "2007"
 title = "Comparing clusterings—an information based distance"
@@ -1468,7 +1580,7 @@ starred = true
 [[paper]]
 id = "karrer2008"
 family = 5
-order = 8
+order = 9
 authors = "Karrer, Levina, Newman"
 year = "2008"
 title = "Robustness of community structure in networks"
@@ -1480,7 +1592,7 @@ status = "todo"
 [[paper]]
 id = "lancichinetti2009"
 family = 5
-order = 9
+order = 10
 authors = "Lancichinetti, Fortunato"
 year = "2009"
 title = "Community detection algorithms: A comparative analysis"
@@ -1492,7 +1604,7 @@ status = "todo"
 [[paper]]
 id = "leskovec2009"
 family = 5
-order = 10
+order = 11
 authors = "Leskovec, Lang, Dasgupta, Mahoney"
 year = "2009"
 title = "Community Structure in Large Networks: Natural Cluster Sizes and the Absence of Large Well-Defined Clusters"
@@ -1504,7 +1616,7 @@ status = "todo"
 [[paper]]
 id = "vinh2010"
 family = 5
-order = 11
+order = 12
 authors = "Vinh, Epps, Bailey"
 year = "2010"
 title = "Information Theoretic Measures for Clusterings Comparison: Variants, Properties, Normalization and Correction for Chance"
@@ -1517,7 +1629,7 @@ note = "Journal of Machine Learning Research 11 (2010), 2837-2854."
 [[paper]]
 id = "fortunato2010"
 family = 5
-order = 12
+order = 13
 authors = "Fortunato"
 year = "2010"
 title = "Community detection in graphs"
@@ -1530,7 +1642,7 @@ starred = true
 [[paper]]
 id = "lancichinetti2010"
 family = 5
-order = 13
+order = 14
 authors = "Lancichinetti, Radicchi, Ramasco"
 year = "2010"
 title = "Statistical significance of communities in networks"
@@ -1542,7 +1654,7 @@ status = "todo"
 [[paper]]
 id = "radicchi2010"
 family = 5
-order = 14
+order = 15
 authors = "Radicchi, Lancichinetti, Ramasco"
 year = "2010"
 title = "Combinatorial approach to modularity"
@@ -1554,7 +1666,7 @@ status = "todo"
 [[paper]]
 id = "mcdaid2011"
 family = 5
-order = 15
+order = 16
 authors = "McDaid, Greene, Hurley"
 year = "2011"
 title = "Normalized mutual information to evaluate overlapping community finding algorithms"
@@ -1566,7 +1678,7 @@ status = "todo"
 [[paper]]
 id = "hric2014"
 family = 5
-order = 16
+order = 17
 authors = "Hric, Darst, Fortunato"
 year = "2014"
 title = "Community detection in networks: Structural communities versus ground truth"
@@ -1578,7 +1690,7 @@ status = "todo"
 [[paper]]
 id = "yang2015"
 family = 5
-order = 17
+order = 18
 authors = "Yang, Leskovec"
 year = "2015"
 title = "Defining and evaluating network communities based on ground-truth"
@@ -1590,7 +1702,7 @@ status = "todo"
 [[paper]]
 id = "perotti2015"
 family = 5
-order = 18
+order = 19
 authors = "Perotti, Tessone, Caldarelli"
 year = "2015"
 title = "Hierarchical mutual information for the comparison of hierarchical community structures in complex networks"
@@ -1602,7 +1714,7 @@ status = "todo"
 [[paper]]
 id = "fortunato2016"
 family = 5
-order = 19
+order = 20
 authors = "Fortunato, Hric"
 year = "2016"
 title = "Community detection in networks: A user guide"
@@ -1614,7 +1726,7 @@ status = "todo"
 [[paper]]
 id = "peel2017"
 family = 5
-order = 20
+order = 21
 authors = "Peel, Larremore, Clauset"
 year = "2017"
 title = "The ground truth about metadata and community detection in networks"
@@ -1627,7 +1739,7 @@ starred = true
 [[paper]]
 id = "gates2017"
 family = 5
-order = 21
+order = 22
 authors = "Gates, Ahn"
 year = "2017"
 title = "The impact of random models on clustering similarity"
@@ -1639,7 +1751,7 @@ status = "todo"
 [[paper]]
 id = "gates2019"
 family = 5
-order = 22
+order = 23
 authors = "Gates, Wood, Hetrick, Ahn"
 year = "2019"
 title = "Element-centric clustering comparison unifies overlaps and hierarchy"
@@ -1651,7 +1763,7 @@ status = "todo"
 [[paper]]
 id = "newman2020"
 family = 5
-order = 23
+order = 24
 authors = "Newman, Cantwell, Young"
 year = "2020"
 title = "Improved mutual information measure for clustering, classification, and community detection"
@@ -1663,7 +1775,7 @@ status = "todo"
 [[paper]]
 id = "gosgens2021"
 family = 5
-order = 24
+order = 25
 authors = "Gösgens, Tikhonov, Prokhorenkova"
 year = "2021"
 title = "Systematic Analysis of Cluster Similarity Indices: How to Validate Validation Measures"
@@ -1676,7 +1788,7 @@ note = "In the Proceedings of the 38th International Conference on Machine Learn
 [[paper]]
 id = "poulin2021"
 family = 5
-order = 25
+order = 26
 authors = "Poulin, Théberge"
 year = "2021"
 title = "Comparing Graph Clusterings: Set Partition Measures vs. Graph-Aware Measures"
@@ -1688,7 +1800,7 @@ status = "todo"
 [[paper]]
 id = "fortunato2022"
 family = 5
-order = 26
+order = 27
 authors = "Fortunato, Newman"
 year = "2022"
 title = "20 years of network community detection"
@@ -1700,7 +1812,7 @@ status = "todo"
 [[paper]]
 id = "peixoto2023-descriptive"
 family = 5
-order = 27
+order = 28
 authors = "Peixoto"
 year = "2023"
 title = "Descriptive vs. Inferential Community Detection in Networks: Pitfalls, Myths and Half-Truths"
@@ -1712,7 +1824,7 @@ status = "todo"
 [[paper]]
 id = "karwa2024"
 family = 5
-order = 28
+order = 29
 authors = "Karwa et al."
 year = "2024"
 title = "Monte Carlo goodness-of-fit tests for degree corrected and related stochastic blockmodels"
@@ -1724,7 +1836,7 @@ status = "todo"
 [[paper]]
 id = "jerdee2024"
 family = 5
-order = 29
+order = 30
 authors = "Jerdee, Kirkley, Newman"
 year = "2024"
 title = "Mutual information and the encoding of contingency tables"
@@ -1736,7 +1848,7 @@ status = "todo"
 [[paper]]
 id = "kojaku2024"
 family = 5
-order = 30
+order = 31
 authors = "Kojaku, Radicchi, Ahn, Fortunato"
 year = "2024"
 title = "Network community detection via neural embeddings"
@@ -1748,7 +1860,7 @@ status = "todo"
 [[paper]]
 id = "jerdee2025"
 family = 5
-order = 31
+order = 32
 authors = "Jerdee, Kirkley, Newman"
 year = "2025"
 title = "Normalized mutual information is a biased measure for classification and community detection"
@@ -1885,9 +1997,35 @@ starred = true
 note = "In the 47th Annual IEEE Symposium on Foundations of Computer Science (FOCS 2006), pp. 475-486."
 
 [[paper]]
-id = "andersen2009"
+id = "andersen2006-communities"
 family = 7
 order = 3
+authors = "Andersen, Lang"
+year = "2006"
+title = "Communities from seed sets"
+url = "https://doi.org/10.1145/1135777.1135814"
+kind = "theory+algorithm"
+root = "Andersen2006Communities"
+status = "todo"
+note = "In the 15th International Conference on World Wide Web (WWW 2006), pp. 223-232."
+
+[[paper]]
+id = "andersen2007"
+family = 7
+order = 4
+authors = "Andersen, Chung"
+year = "2007"
+title = "Detecting sharp drops in PageRank and a simplified local partitioning algorithm"
+url = "https://doi.org/10.1007/978-3-540-72504-6_1"
+kind = "theory+algorithm"
+root = "Andersen2007"
+status = "todo"
+note = "In Theory and Applications of Models of Computation (TAMC 2007), Lecture Notes in Computer Science 4484, pp. 1-12."
+
+[[paper]]
+id = "andersen2009"
+family = 7
+order = 5
 authors = "Andersen, Peres"
 year = "2009"
 title = "Finding Sparse Cuts Locally Using Evolving Sets"
@@ -1900,7 +2038,7 @@ note = "In the Proceedings of the 41st Annual ACM Symposium on Theory of Computi
 [[paper]]
 id = "chung2009"
 family = 7
-order = 4
+order = 6
 authors = "Chung"
 year = "2009"
 title = "A Local Graph Partitioning Algorithm Using Heat Kernel Pagerank"
@@ -1912,7 +2050,7 @@ status = "todo"
 [[paper]]
 id = "gleich2012"
 family = 7
-order = 5
+order = 7
 authors = "Gleich, Seshadhri"
 year = "2012"
 title = "Vertex neighborhoods, low conductance cuts, and good seeds for local community methods"
@@ -1925,7 +2063,7 @@ note = "In the 18th ACM SIGKDD International Conference on Knowledge Discovery a
 [[paper]]
 id = "mahoney2012"
 family = 7
-order = 6
+order = 8
 authors = "Mahoney, Orecchia, Vishnoi"
 year = "2012"
 title = "A Local Spectral Method for Graphs: with Applications to Improving Graph Partitions and Exploring Data Graphs Locally"
@@ -1937,7 +2075,7 @@ status = "todo"
 [[paper]]
 id = "spielman2013"
 family = 7
-order = 7
+order = 9
 authors = "Spielman, Teng"
 year = "2013"
 title = "A Local Clustering Algorithm for Massive Graphs and Its Application to Nearly Linear Time Graph Partitioning"
@@ -1949,7 +2087,7 @@ status = "todo"
 [[paper]]
 id = "zhu2013-local"
 family = 7
-order = 8
+order = 10
 authors = "Zhu, Lattanzi, Mirrokni"
 year = "2013"
 title = "A local algorithm for finding well-connected clusters"
@@ -1962,7 +2100,7 @@ note = "In the 30th International Conference on Machine Learning (ICML 2013)."
 [[paper]]
 id = "kloster2014"
 family = 7
-order = 9
+order = 11
 authors = "Kloster, Gleich"
 year = "2014"
 title = "Heat kernel based community detection"
@@ -1974,7 +2112,7 @@ status = "todo"
 [[paper]]
 id = "orecchia2014"
 family = 7
-order = 10
+order = 12
 authors = "Orecchia, Zhu"
 year = "2014"
 title = "Flow-based algorithms for local graph clustering"
@@ -1987,7 +2125,7 @@ note = "In the Twenty-Fifth Annual ACM-SIAM Symposium on Discrete Algorithms (SO
 [[paper]]
 id = "kloumann2016"
 family = 7
-order = 11
+order = 13
 authors = "Kloumann, Ugander, Kleinberg"
 year = "2016"
 title = "Block models and personalized PageRank"
@@ -1999,7 +2137,7 @@ status = "todo"
 [[paper]]
 id = "crd"
 family = 7
-order = 12
+order = 14
 short = "CRD"
 authors = "Wang, Fountoulakis, Henzinger, Mahoney, Rao"
 year = "2017"
@@ -2013,7 +2151,7 @@ note = "In the 34th International Conference on Machine Learning (ICML 2017), pp
 [[paper]]
 id = "fountoulakis2020"
 family = 7
-order = 13
+order = 15
 authors = "Fountoulakis, Wang, Yang"
 year = "2020"
 title = "p-Norm Flow Diffusion for Local Graph Clustering"
@@ -2669,9 +2807,21 @@ root = "Krivanek1986"
 status = "todo"
 
 [[paper]]
-id = "strehl2002"
+id = "grotschel1989"
 family = 10
 order = 2
+authors = "Grötschel, Wakabayashi"
+year = "1989"
+title = "A cutting plane algorithm for a clustering problem"
+url = "https://doi.org/10.1007/bf01589097"
+kind = "method"
+root = "Grotschel1989"
+status = "todo"
+
+[[paper]]
+id = "strehl2002"
+family = 10
+order = 3
 authors = "Strehl, Ghosh"
 year = "2002"
 title = "Cluster Ensembles — A Knowledge Reuse Framework for Combining Multiple Partitions"
@@ -2684,7 +2834,7 @@ note = "Journal of Machine Learning Research 3 (2002), 583-617."
 [[paper]]
 id = "bansal2004"
 family = 10
-order = 3
+order = 4
 authors = "Bansal, Blum, Chawla"
 year = "2004"
 title = "Correlation Clustering"
@@ -2697,7 +2847,7 @@ starred = true
 [[paper]]
 id = "filkov2004"
 family = 10
-order = 4
+order = 5
 authors = "Filkov, Skiena"
 year = "2004"
 title = "Integrating Microarray Data by Consensus Clustering"
@@ -2707,9 +2857,21 @@ root = "Filkov2004"
 status = "todo"
 
 [[paper]]
+id = "shamir2004"
+family = 10
+order = 6
+authors = "Shamir, Sharan, Tsur"
+year = "2004"
+title = "Cluster graph modification problems"
+url = "https://doi.org/10.1016/j.dam.2004.01.007"
+kind = "theory+algorithm"
+root = "Shamir2004"
+status = "todo"
+
+[[paper]]
 id = "charikar2005"
 family = 10
-order = 5
+order = 7
 authors = "Charikar, Guruswami, Wirth"
 year = "2005"
 title = "Clustering with qualitative information"
@@ -2721,7 +2883,7 @@ status = "todo"
 [[paper]]
 id = "topchy2005"
 family = 10
-order = 6
+order = 8
 authors = "Topchy, Jain, Punch"
 year = "2005"
 title = "Clustering ensembles: models of consensus and weak partitions"
@@ -2733,7 +2895,7 @@ status = "todo"
 [[paper]]
 id = "demaine2006"
 family = 10
-order = 7
+order = 9
 authors = "Demaine, Emanuel, Fiat, Immorlica"
 year = "2006"
 title = "Correlation clustering in general weighted graphs"
@@ -2745,7 +2907,7 @@ status = "todo"
 [[paper]]
 id = "gionis2007"
 family = 10
-order = 8
+order = 10
 authors = "Gionis, Mannila, Tsaparas"
 year = "2007"
 title = "Clustering aggregation"
@@ -2757,7 +2919,7 @@ status = "todo"
 [[paper]]
 id = "bonizzoni2008"
 family = 10
-order = 9
+order = 11
 authors = "Bonizzoni, Della Vedova, Dondi, Jiang"
 year = "2008"
 title = "On the approximation of correlation clustering and consensus clustering"
@@ -2769,7 +2931,7 @@ status = "todo"
 [[paper]]
 id = "ailon2008"
 family = 10
-order = 10
+order = 12
 authors = "Ailon, Charikar, Newman"
 year = "2008"
 title = "Aggregating inconsistent information: Ranking and clustering"
@@ -2779,9 +2941,22 @@ root = "Ailon2008"
 status = "todo"
 
 [[paper]]
+id = "mathieu2010"
+family = 10
+order = 13
+authors = "Mathieu, Schudy"
+year = "2010"
+title = "Correlation Clustering with Noisy Input"
+url = "https://doi.org/10.1137/1.9781611973075.58"
+kind = "theory+algorithm"
+root = "Mathieu2010"
+status = "todo"
+note = "In the 21st Annual ACM-SIAM Symposium on Discrete Algorithms (SODA 2010), pp. 712-728."
+
+[[paper]]
 id = "lancichinetti2012"
 family = 10
-order = 11
+order = 14
 authors = "Lancichinetti, Fortunato"
 year = "2012"
 title = "Consensus clustering in complex networks"
@@ -2794,7 +2969,7 @@ starred = true
 [[paper]]
 id = "chawla2015"
 family = 10
-order = 12
+order = 15
 authors = "Chawla, Makarychev, Schramm, Yaroslavtsev"
 year = "2015"
 title = "Near Optimal LP Rounding Algorithm for Correlation Clustering on Complete and Complete k-partite Graphs"
@@ -2807,7 +2982,7 @@ note = "In the 47th Annual ACM Symposium on Theory of Computing (STOC 2015), pp.
 [[paper]]
 id = "jeub2018"
 family = 10
-order = 13
+order = 16
 authors = "Jeub, Sporns, Fortunato"
 year = "2018"
 title = "Multiresolution Consensus Clustering in Networks"
@@ -2819,7 +2994,7 @@ status = "todo"
 [[paper]]
 id = "lambdacc"
 family = 10
-order = 14
+order = 17
 short = "LambdaCC"
 authors = "Veldt, Gleich, Wirth"
 year = "2018"
@@ -2833,7 +3008,7 @@ note = "In the 2018 World Wide Web Conference (WWW 2018), pp. 439-448."
 [[paper]]
 id = "tandon2019"
 family = 10
-order = 15
+order = 18
 authors = "Tandon, Albeshri, Thayananthan, Alhalabi, Fortunato"
 year = "2019"
 title = "Fast consensus clustering in complex networks"
@@ -2845,7 +3020,7 @@ status = "todo"
 [[paper]]
 id = "ecg"
 family = 10
-order = 16
+order = 19
 short = "ECG"
 authors = "Poulin, Théberge"
 year = "2019"
@@ -2858,7 +3033,7 @@ status = "todo"
 [[paper]]
 id = "riolo2020"
 family = 10
-order = 17
+order = 20
 authors = "Riolo, Newman"
 year = "2020"
 title = "Consistency of community structure in complex networks"
@@ -2870,7 +3045,7 @@ status = "todo"
 [[paper]]
 id = "peixoto2021"
 family = 10
-order = 18
+order = 21
 authors = "Peixoto"
 year = "2021"
 title = "Revealing Consensus and Dissensus between Network Partitions"
@@ -2882,7 +3057,7 @@ status = "todo"
 [[paper]]
 id = "kirkley2022"
 family = 10
-order = 19
+order = 22
 authors = "Kirkley, Newman"
 year = "2022"
 title = "Representative community divisions of networks"
@@ -2894,7 +3069,7 @@ status = "todo"
 [[paper]]
 id = "cohen-addad2022"
 family = 10
-order = 20
+order = 23
 authors = "Cohen-Addad, Lee, Newman"
 year = "2022"
 title = "Correlation Clustering with Sherali-Adams"
@@ -2907,7 +3082,7 @@ note = "In the 63rd Annual IEEE Symposium on Foundations of Computer Science (FO
 [[paper]]
 id = "bengali2023"
 family = 10
-order = 21
+order = 24
 authors = "Bengali, Veldt"
 year = "2023"
 title = "Faster Approximation Algorithms for Parameterized Graph Clustering and Edge Labeling"
@@ -2920,7 +3095,7 @@ note = "In the 32nd ACM International Conference on Information and Knowledge Ma
 [[paper]]
 id = "cohen-addad2023"
 family = 10
-order = 22
+order = 25
 authors = "Cohen-Addad, Lee, Li, Newman"
 year = "2023"
 title = "Handling Correlated Rounding Error via Preclustering: A 1.73-approximation for Correlation Clustering"
@@ -2933,7 +3108,7 @@ note = "In the 64th Annual IEEE Symposium on Foundations of Computer Science (FO
 [[paper]]
 id = "hussain2025"
 family = 10
-order = 23
+order = 26
 authors = "Hussain, Halappanavar, Chatterjee, Radicchi, Fortunato, Azad"
 year = "2025"
 title = "Parallel median consensus clustering in complex networks"
@@ -2945,7 +3120,7 @@ status = "todo"
 [[paper]]
 id = "fastensemble"
 family = 10
-order = 24
+order = 27
 short = "FastEnsemble"
 authors = "Tabatabaee, Wedell, Park, Warnow"
 year = "2025"
@@ -2958,7 +3133,7 @@ status = "todo"
 [[paper]]
 id = "cvc"
 family = 10
-order = 25
+order = 28
 short = "CVC"
 authors = "Vu-Le, Park, Chen, Lamy, Alessi, Harb, Chacko, Warnow"
 year = "2026"
@@ -2999,9 +3174,21 @@ root = "Mishra2008"
 status = "todo"
 
 [[paper]]
-id = "rombach2014"
+id = "chen2012"
 family = 11
 order = 3
+authors = "Chen, Saad"
+year = "2012"
+title = "Dense Subgraph Extraction with Application to Community Detection"
+url = "https://doi.org/10.1109/tkde.2010.271"
+kind = "method"
+root = "Chen2012"
+status = "todo"
+
+[[paper]]
+id = "rombach2014"
+family = 11
+order = 4
 authors = "Rombach, Porter, Fowler, Mucha"
 year = "2014"
 title = "Core-Periphery Structure in Networks"
@@ -3013,7 +3200,7 @@ status = "todo"
 [[paper]]
 id = "zhang2015"
 family = 11
-order = 4
+order = 5
 authors = "Zhang, Martin, Newman"
 year = "2015"
 title = "Identification of core-periphery structure in networks"
@@ -3025,7 +3212,7 @@ status = "todo"
 [[paper]]
 id = "wedell2022"
 family = 11
-order = 5
+order = 6
 authors = "Wedell, Park, Korobskiy, Warnow, Chacko"
 year = "2022"
 title = "Center–periphery structure in research communities"
@@ -3037,7 +3224,7 @@ status = "todo"
 [[paper]]
 id = "vu-le2026-dense"
 family = 11
-order = 6
+order = 7
 authors = "Vu-Le, Lamy, Alessi, Chen, Park, Harb, Chacko, Warnow"
 year = "2026"
 title = "Dense Subgraph Clustering and a New Cluster Ensemble Method"
@@ -3314,9 +3501,48 @@ status = "todo"
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "mucha2010"
+id = "chakrabarti2006"
 family = 14
 order = 1
+authors = "Chakrabarti, Kumar, Tomkins"
+year = "2006"
+title = "Evolutionary clustering"
+url = "https://doi.org/10.1145/1150402.1150467"
+kind = "method"
+root = "Chakrabarti2006"
+status = "todo"
+note = "In the 12th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD 2006), pp. 554-560."
+
+[[paper]]
+id = "chi2007"
+family = 14
+order = 2
+authors = "Chi, Song, Zhou, Hino, Tseng"
+year = "2007"
+title = "Evolutionary spectral clustering by incorporating temporal smoothness"
+url = "https://doi.org/10.1145/1281192.1281212"
+kind = "method"
+root = "Chi2007"
+status = "todo"
+note = "In the 13th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD 2007), pp. 153-162."
+
+[[paper]]
+id = "tantipathananandh2007"
+family = 14
+order = 3
+authors = "Tantipathananandh, Berger-Wolf, Kempe"
+year = "2007"
+title = "A framework for community identification in dynamic social networks"
+url = "https://doi.org/10.1145/1281192.1281269"
+kind = "theory+algorithm"
+root = "Tantipathananandh2007"
+status = "todo"
+note = "In the 13th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD 2007), pp. 717-726."
+
+[[paper]]
+id = "mucha2010"
+family = 14
+order = 4
 authors = "Mucha, Richardson, Macon, Porter, Onnela"
 year = "2010"
 title = "Community Structure in Time-Dependent, Multiscale, and Multiplex Networks"
@@ -3329,7 +3555,7 @@ starred = true
 [[paper]]
 id = "de-domenico2013"
 family = 14
-order = 2
+order = 5
 authors = "De Domenico, Solé-Ribalta, Cozzo, Kivelä, Moreno, Porter, Gómez, Arenas"
 year = "2013"
 title = "Mathematical Formulation of Multilayer Networks"
@@ -3341,7 +3567,7 @@ status = "todo"
 [[paper]]
 id = "xu2014"
 family = 14
-order = 3
+order = 6
 authors = "Xu, Hero"
 year = "2014"
 title = "Dynamic Stochastic Blockmodels for Time-Evolving Social Networks"
@@ -3353,7 +3579,7 @@ status = "todo"
 [[paper]]
 id = "de-domenico2015"
 family = 14
-order = 4
+order = 7
 authors = "De Domenico, Lancichinetti, Arenas, Rosvall"
 year = "2015"
 title = "Identifying Modular Flows on Multilayer Networks Reveals Highly Overlapping Organization in Interconnected Systems"
@@ -3365,7 +3591,7 @@ status = "todo"
 [[paper]]
 id = "bazzi2016"
 family = 14
-order = 5
+order = 8
 authors = "Bazzi, Porter, Williams, McDonald, Fenn, Howison"
 year = "2016"
 title = "Community Detection in Temporal Multilayer Networks, with an Application to Correlation Networks"
@@ -3377,7 +3603,7 @@ status = "todo"
 [[paper]]
 id = "paul2016"
 family = 14
-order = 6
+order = 9
 authors = "Paul, Chen"
 year = "2016"
 title = "Consistent community detection in multi-relational data through restricted multi-layer stochastic blockmodel"
@@ -3389,7 +3615,7 @@ status = "todo"
 [[paper]]
 id = "smlsbm"
 family = 14
-order = 7
+order = 10
 short = "sMLSBM"
 authors = "Stanley, Shai, Taylor, Mucha"
 year = "2016"
@@ -3402,7 +3628,7 @@ status = "todo"
 [[paper]]
 id = "taylor2016"
 family = 14
-order = 8
+order = 11
 authors = "Taylor, Shai, Stanley, Mucha"
 year = "2016"
 title = "Enhanced Detectability of Community Structure in Multilayer Networks through Layer Aggregation"
@@ -3414,7 +3640,7 @@ status = "todo"
 [[paper]]
 id = "de-bacco2017"
 family = 14
-order = 9
+order = 12
 authors = "De Bacco, Power, Larremore, Moore"
 year = "2017"
 title = "Community detection, link prediction, and layer interdependence in multilayer networks"
@@ -3426,7 +3652,7 @@ status = "todo"
 [[paper]]
 id = "matias2017"
 family = 14
-order = 10
+order = 13
 authors = "Matias, Miele"
 year = "2017"
 title = "Statistical Clustering of Temporal Networks Through a Dynamic Stochastic Block Model"
@@ -3438,7 +3664,7 @@ status = "todo"
 [[paper]]
 id = "peixoto2017-modelling"
 family = 14
-order = 11
+order = 14
 authors = "Peixoto, Rosvall"
 year = "2017"
 title = "Modelling sequences and temporal networks with dynamic community structures"
@@ -3450,7 +3676,7 @@ status = "todo"
 [[paper]]
 id = "zhang2017"
 family = 14
-order = 12
+order = 15
 authors = "Zhang, Moore, Newman"
 year = "2017"
 title = "Random graph models for dynamic networks"
@@ -3462,7 +3688,7 @@ status = "todo"
 [[paper]]
 id = "pamfil2019"
 family = 14
-order = 13
+order = 16
 authors = "Pamfil, Howison, Lambiotte, Porter"
 year = "2019"
 title = "Relating Modularity Maximization and Stochastic Block Models in Multilayer Networks"
@@ -3474,7 +3700,7 @@ status = "todo"
 [[paper]]
 id = "pensky2019-dynamic"
 family = 14
-order = 14
+order = 17
 authors = "Pensky"
 year = "2019"
 title = "Dynamic network models and graphon estimation"
@@ -3486,7 +3712,7 @@ status = "todo"
 [[paper]]
 id = "pensky2019-spectral"
 family = 14
-order = 15
+order = 18
 authors = "Pensky, Zhang"
 year = "2019"
 title = "Spectral clustering in the dynamic stochastic block model"
@@ -3498,7 +3724,7 @@ status = "todo"
 [[paper]]
 id = "dall-amico2020"
 family = 14
-order = 16
+order = 19
 authors = "Dall'Amico, Couillet, Tremblay"
 year = "2020"
 title = "Community detection in sparse time-evolving graphs with a dynamical Bethe-Hessian"
@@ -3511,7 +3737,7 @@ note = "In Advances in Neural Information Processing Systems 33 (NeurIPS 2020)."
 [[paper]]
 id = "bovet2022"
 family = 14
-order = 17
+order = 20
 authors = "Bovet, Delvenne, Lambiotte"
 year = "2022"
 title = "Flow stability for dynamic community detection"
@@ -3525,9 +3751,34 @@ status = "todo"
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "zhou2007"
+id = "bolla1993"
 family = 15
 order = 1
+authors = "Bolla"
+year = "1993"
+title = "Spectra, Euclidean representations and clusterings of hypergraphs"
+url = "https://doi.org/10.1016/0012-365x(93)90322-k"
+kind = "theory"
+root = "Bolla1993"
+status = "todo"
+
+[[paper]]
+id = "agarwal2006"
+family = 15
+order = 2
+authors = "Agarwal, Branson, Belongie"
+year = "2006"
+title = "Higher order learning with graphs"
+url = "https://doi.org/10.1145/1143844.1143847"
+kind = "theory+method"
+root = "Agarwal2006"
+status = "todo"
+note = "In the 23rd International Conference on Machine Learning (ICML 2006), pp. 17-24."
+
+[[paper]]
+id = "zhou2007"
+family = 15
+order = 3
 authors = "Zhou, Huang, Schölkopf"
 year = "2007"
 title = "Learning with Hypergraphs: Clustering, Classification, and Embedding"
@@ -3540,7 +3791,7 @@ starred = true
 [[paper]]
 id = "arenas2008-motif"
 family = 15
-order = 2
+order = 4
 authors = "Arenas, Fernández, Fortunato, Gómez"
 year = "2008"
 title = "Motif-based communities in complex networks"
@@ -3552,7 +3803,7 @@ status = "todo"
 [[paper]]
 id = "angelini2015"
 family = 15
-order = 3
+order = 5
 authors = "Angelini, Caltagirone, Krzakala, Zdeborova"
 year = "2015"
 title = "Spectral detection on sparse hypergraphs"
@@ -3565,7 +3816,7 @@ note = "In the 53rd Annual Allerton Conference on Communication, Control, and Co
 [[paper]]
 id = "benson2016"
 family = 15
-order = 4
+order = 6
 authors = "Benson, Gleich, Leskovec"
 year = "2016"
 title = "Higher-order organization of complex networks"
@@ -3578,7 +3829,7 @@ starred = true
 [[paper]]
 id = "ghoshdastidar2017-consistency"
 family = 15
-order = 5
+order = 7
 authors = "Ghoshdastidar, Dukkipati"
 year = "2017"
 title = "Consistency of spectral hypergraph partitioning under planted partition model"
@@ -3590,7 +3841,7 @@ status = "todo"
 [[paper]]
 id = "ghoshdastidar2017-uniform"
 family = 15
-order = 6
+order = 8
 authors = "Ghoshdastidar, Dukkipati"
 year = "2017"
 title = "Uniform hypergraph partitioning: Provable tensor methods and sampling techniques"
@@ -3602,7 +3853,7 @@ status = "todo"
 [[paper]]
 id = "tsourakakis2017"
 family = 15
-order = 7
+order = 9
 authors = "Tsourakakis, Pachocki, Mitzenmacher"
 year = "2017"
 title = "Scalable Motif-aware Graph Clustering"
@@ -3613,9 +3864,22 @@ status = "todo"
 note = "In the 26th International Conference on World Wide Web (WWW 2017), pp. 1451-1460."
 
 [[paper]]
+id = "yin2017"
+family = 15
+order = 10
+authors = "Yin, Benson, Leskovec, Gleich"
+year = "2017"
+title = "Local Higher-Order Graph Clustering"
+url = "https://doi.org/10.1145/3097983.3098069"
+kind = "theory+algorithm"
+root = "Yin2017"
+status = "todo"
+note = "In the 23rd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD 2017), pp. 555-564."
+
+[[paper]]
 id = "ahn2018"
 family = 15
-order = 8
+order = 11
 authors = "Ahn, Lee, Suh"
 year = "2018"
 title = "Hypergraph Spectral Clustering in the Weighted Stochastic Block Model"
@@ -3627,7 +3891,7 @@ status = "todo"
 [[paper]]
 id = "chien2019"
 family = 15
-order = 9
+order = 12
 authors = "Chien, Lin, Wang"
 year = "2019"
 title = "On the Minimax Misclassification Ratio of Hypergraph Community Detection"
@@ -3639,7 +3903,7 @@ status = "todo"
 [[paper]]
 id = "kaminski2019"
 family = 15
-order = 10
+order = 13
 authors = "Kamiński, Poulin, Prałat, Szufel, Théberge"
 year = "2019"
 title = "Clustering via hypergraph modularity"
@@ -3651,7 +3915,7 @@ status = "todo"
 [[paper]]
 id = "amburg2020"
 family = 15
-order = 11
+order = 14
 authors = "Amburg, Veldt, Benson"
 year = "2020"
 title = "Clustering in graphs and hypergraphs with categorical edge labels"
@@ -3664,7 +3928,7 @@ note = "In The Web Conference 2020 (WWW 2020), pp. 706-717."
 [[paper]]
 id = "cole2020"
 family = 15
-order = 12
+order = 15
 authors = "Cole, Zhu"
 year = "2020"
 title = "Exact recovery in the hypergraph stochastic block model: A spectral algorithm"
@@ -3676,7 +3940,7 @@ status = "todo"
 [[paper]]
 id = "veldt2020"
 family = 15
-order = 13
+order = 16
 authors = "Veldt, Wirth, Gleich"
 year = "2020"
 title = "Parameterized Correlation Clustering in Hypergraphs and Bipartite Graphs"
@@ -3689,7 +3953,7 @@ note = "In the 26th ACM SIGKDD International Conference on Knowledge Discovery a
 [[paper]]
 id = "chodrow2021"
 family = 15
-order = 14
+order = 17
 authors = "Chodrow, Veldt, Benson"
 year = "2021"
 title = "Generative hypergraph clustering: From blockmodels to modularity"
@@ -3701,7 +3965,7 @@ status = "todo"
 [[paper]]
 id = "jin2021-sharp"
 family = 15
-order = 15
+order = 18
 authors = "Jin, Ke, Liang"
 year = "2021"
 title = "Sharp impossibility results for hypergraph testing"
@@ -3714,7 +3978,7 @@ note = "In Advances in Neural Information Processing Systems 34 (NeurIPS 2021)."
 [[paper]]
 id = "pal2021"
 family = 15
-order = 16
+order = 19
 authors = "Pal, Zhu"
 year = "2021"
 title = "Community detection in the sparse hypergraph stochastic block model"
@@ -3726,7 +3990,7 @@ status = "todo"
 [[paper]]
 id = "chodrow2023"
 family = 15
-order = 17
+order = 20
 authors = "Chodrow, Eikmeier, Haddock"
 year = "2023"
 title = "Nonbacktracking spectral clustering of nonuniform hypergraphs"
@@ -3738,7 +4002,7 @@ status = "todo"
 [[paper]]
 id = "zhang2023-exact"
 family = 15
-order = 18
+order = 21
 authors = "Zhang, Tan"
 year = "2023"
 title = "Exact Recovery in the General Hypergraph Stochastic Block Model"
@@ -3752,9 +4016,87 @@ status = "todo"
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "huang2015"
+id = "faloutsos2004"
 family = 16
 order = 1
+authors = "Faloutsos, McCurley, Tomkins"
+year = "2004"
+title = "Fast discovery of connection subgraphs"
+url = "https://doi.org/10.1145/1014052.1014068"
+kind = "theory+algorithm"
+root = "Faloutsos2004"
+status = "todo"
+note = "In the 10th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD 2004), pp. 118-127."
+
+[[paper]]
+id = "tong2006"
+family = 16
+order = 2
+authors = "Tong, Faloutsos"
+year = "2006"
+title = "Center-piece subgraphs: problem definition and fast solutions"
+url = "https://doi.org/10.1145/1150402.1150448"
+kind = "theory+algorithm"
+root = "Tong2006"
+status = "todo"
+note = "In the 12th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD 2006), pp. 404-413."
+
+[[paper]]
+id = "sozio2010"
+family = 16
+order = 3
+authors = "Sozio, Gionis"
+year = "2010"
+title = "The community-search problem and how to plan a successful cocktail party"
+url = "https://doi.org/10.1145/1835804.1835923"
+kind = "theory+algorithm"
+root = "Sozio2010"
+status = "todo"
+note = "In the 16th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD 2010), pp. 939-948."
+
+[[paper]]
+id = "cui2013"
+family = 16
+order = 4
+authors = "Cui, Xiao, Wang, Lu, Wang"
+year = "2013"
+title = "Online search of overlapping communities"
+url = "https://doi.org/10.1145/2463676.2463722"
+kind = "theory+algorithm"
+root = "Cui2013"
+status = "todo"
+note = "In the 2013 ACM SIGMOD International Conference on Management of Data (SIGMOD 2013), pp. 277-288."
+
+[[paper]]
+id = "huang2014"
+family = 16
+order = 5
+authors = "Huang, Cheng, Qin, Tian, Yu"
+year = "2014"
+title = "Querying k-truss community in large and dynamic graphs"
+url = "https://doi.org/10.1145/2588555.2610495"
+kind = "theory+algorithm"
+root = "Huang2014"
+status = "todo"
+note = "In the 2014 ACM SIGMOD International Conference on Management of Data (SIGMOD 2014), pp. 1311-1322."
+
+[[paper]]
+id = "kloumann2014"
+family = 16
+order = 6
+authors = "Kloumann, Kleinberg"
+year = "2014"
+title = "Community membership identification from small seed sets"
+url = "https://doi.org/10.1145/2623330.2623621"
+kind = "theory+method"
+root = "Kloumann2014"
+status = "todo"
+note = "In the 20th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD 2014), pp. 1366-1375."
+
+[[paper]]
+id = "huang2015"
+family = 16
+order = 7
 authors = "Huang, Lakshmanan, Yu, Cheng"
 year = "2015"
 title = "Approximate closest community search in networks"
@@ -3766,7 +4108,7 @@ status = "todo"
 [[paper]]
 id = "li2015"
 family = 16
-order = 2
+order = 8
 authors = "Li, Qin, Yu, Mao"
 year = "2015"
 title = "Influential community search in large networks"
@@ -3778,7 +4120,7 @@ status = "todo"
 [[paper]]
 id = "ruchansky2015"
 family = 16
-order = 3
+order = 9
 authors = "Ruchansky, Bonchi, García-Soriano, Gullo, Kourtellis"
 year = "2015"
 title = "The Minimum Wiener Connector Problem"
@@ -3791,7 +4133,7 @@ note = "In the 2015 ACM SIGMOD International Conference on Management of Data (S
 [[paper]]
 id = "wu2015"
 family = 16
-order = 4
+order = 10
 authors = "Wu, Jin, Li, Zhang"
 year = "2015"
 title = "Robust Local Community Detection: On Free Rider Effect and Its Elimination"
@@ -3801,9 +4143,21 @@ root = "Wu2015"
 status = "todo"
 
 [[paper]]
+id = "barbieri2015"
+family = 16
+order = 11
+authors = "Barbieri, Bonchi, Galimberti, Gullo"
+year = "2015"
+title = "Efficient and effective community search"
+url = "https://doi.org/10.1007/s10618-015-0422-1"
+kind = "theory+algorithm"
+root = "Barbieri2015"
+status = "todo"
+
+[[paper]]
 id = "fang2016"
 family = 16
-order = 5
+order = 12
 authors = "Fang, Cheng, Luo, Hu"
 year = "2016"
 title = "Effective community search for large attributed graphs"
@@ -3811,3 +4165,16 @@ url = "https://doi.org/10.14778/2994509.2994538"
 kind = "theory+algorithm"
 root = "Fang2016"
 status = "todo"
+
+[[paper]]
+id = "hu2016"
+family = 16
+order = 13
+authors = "Hu, Wu, Cheng, Luo, Fang"
+year = "2016"
+title = "Querying Minimal Steiner Maximum-Connected Subgraphs in Large Graphs"
+url = "https://doi.org/10.1145/2983323.2983748"
+kind = "theory+algorithm"
+root = "Hu2016"
+status = "todo"
+note = "In the 25th ACM International Conference on Information and Knowledge Management (CIKM 2016), pp. 1241-1250."
