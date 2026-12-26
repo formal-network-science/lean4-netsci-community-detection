@@ -1457,7 +1457,7 @@ url = "https://doi.org/10.1140/epjst/e2010-01179-1"
 kind = "method"
 root = "Rosvall2009"
 status = "formalized"
-commit = "4f4c9847f6e8fa4b4ca68892fda4ab1576fa8fdf"
+commit = "ca9e195ee6d8c03e7e9939b7c37c3eb640ecf813"
 builds_on = ["delvenne2010"]
 
 [[paper]]
