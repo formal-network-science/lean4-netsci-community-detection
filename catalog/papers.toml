@@ -1620,7 +1620,7 @@ url = "https://doi.org/10.1007/BF01908075"
 kind = "theory"
 root = "Hubert1985"
 status = "formalized"
-commit = "eebd112e581b31e67653089d0905266b45cbbec3"
+commit = "532164dedc07dbc25f93f9e80b4925b8f4f76e1b"
 builds_on = ["fowlkes1983"]
 starred = true
 
