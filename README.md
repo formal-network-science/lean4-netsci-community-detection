@@ -11,8 +11,8 @@ temporal, multilayer and higher-order networks, and the search for the community
 This repository is a hub of methods in the collection rooted at
 [lean4-netsci](https://github.com/formal-network-science/lean4-netsci). It holds the library
 [`NetSciCommunityDetection`](NetSciCommunityDetection), for what two or more of its papers share and
-the root library does not hold. It has no modules yet; its
-[README](NetSciCommunityDetection/README.md) says what goes there, and the catalog of the papers,
+the root library does not hold; its [README](NetSciCommunityDetection/README.md) says what is there
+and what goes there. It also holds the catalog of the papers,
 [`catalog/papers.toml`](catalog/papers.toml), from which the status and the checklist below are
 generated.
 

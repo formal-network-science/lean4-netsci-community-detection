@@ -22,7 +22,9 @@ open Lean Elab Command
 namespace NetSciCommunityDetectionAudit
 
 /-- The main theorems of the library, with a short label. -/
-meta def mainResults : List (String × Name) := []
+meta def mainResults : List (String × Name) :=
+  [("local moving stops at a local optimum",
+    ``NetSciCommunityDetection.IsLocalMoving.opt_of_card_le)]
 
 /-- Lean's standard axioms. -/
 meta def standardAxioms : List Name := [``propext, ``Classical.choice, ``Quot.sound]

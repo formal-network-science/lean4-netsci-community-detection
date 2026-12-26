@@ -5,9 +5,11 @@ and that the root library [lean4-netsci](https://github.com/formal-network-scien
 the tree above every repository that uses it: a result that one paper uses stays in that paper's
 repository; one that papers of several hubs use, or that textbooks state, goes to the root library.
 
-It has no modules yet.
+| Module | Contents |
+| --- | --- |
+| [`LocalMoving`](LocalMoving.lean) | local moving, the first phase of the Louvain algorithm, for any quality function and any rule that chooses the moves: rounds of strictly improving moves stop at a local optimum |
 
-Its modules will be `NetSciCommunityDetection.*`, and import only Mathlib, `NetworkScience` and this library;
+Its modules are `NetSciCommunityDetection.*`, and import only Mathlib, `NetworkScience` and this library;
 [`NetSciCommunityDetection.lean`](../NetSciCommunityDetection.lean) imports them all. Their declarations go in Mathlib's namespaces for
 general mathematics (`ForMathlib/`), in `External.<Src>` for the results of a cited source
 (`External/<Src>/`, each folder with a README that says what of its source is proved, and whether
