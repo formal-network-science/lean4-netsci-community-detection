@@ -116,7 +116,7 @@ url = "https://proceedings.neurips.cc/paper_files/paper/2002/hash/43e4e6a6f341e0
 kind = "theory"
 root = "Kleinberg2002"
 status = "formalized"
-commit = "1d72bfde59cd44d7064cd813eecf9167e9cefe11"
+commit = "14480b59da9ee4a0c0e615f717234f4bb22948e8"
 note = "In Advances in Neural Information Processing Systems 15 (NeurIPS 2002), 463-470."
 
 [[paper]]
