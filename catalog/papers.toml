@@ -1589,7 +1589,10 @@ title = "Objective Criteria for the Evaluation of Clustering Methods"
 url = "https://doi.org/10.1080/01621459.1971.10482356"
 kind = "theory"
 root = "Rand1971"
-status = "todo"
+status = "partial"
+covered_by = [
+  { repo = "lean4-hubert1985", what = "the index of the similarity of two partitions, from their contingency table (Hubert1985.equation1)" },
+]
 
 [[paper]]
 id = "fowlkes1983"
@@ -1601,7 +1604,10 @@ title = "A Method for Comparing Two Hierarchical Clusterings"
 url = "https://doi.org/10.1080/01621459.1983.10478008"
 kind = "theory+method"
 root = "Fowlkes1983"
-status = "todo"
+status = "partial"
+covered_by = [
+  { repo = "lean4-hubert1985", what = "the generalized hypergeometric law of the matching matrix of two random clusterings with given cluster sizes, its factorial moments and the mean of T_k (Appendix, p. 568; External.FowlkesMallows1983.hypergeometric_law, External.FowlkesMallows1983.factorial_moment, External.FowlkesMallows1983.mean_T)" },
+]
 
 [[paper]]
 id = "hubert1985"
@@ -1613,7 +1619,9 @@ title = "Comparing partitions"
 url = "https://doi.org/10.1007/BF01908075"
 kind = "theory"
 root = "Hubert1985"
-status = "todo"
+status = "formalized"
+commit = "eebd112e581b31e67653089d0905266b45cbbec3"
+builds_on = ["fowlkes1983"]
 starred = true
 
 [[paper]]

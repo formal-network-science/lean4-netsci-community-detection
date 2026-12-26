@@ -34,7 +34,7 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | [2. Divisive, greedy and multilevel algorithms](#2-divisive-greedy-and-multilevel-algorithms) | 19 | 2 | 0 | 0 | 17 |
 | [3. Spectral and matrix methods](#3-spectral-and-matrix-methods) | 33 | 0 | 0 | 0 | 33 |
 | [4. Random walks, flow and compression](#4-random-walks-flow-and-compression) | 14 | 1 | 0 | 1 | 12 |
-| [5. Evaluation, comparison and goodness of fit](#5-evaluation-comparison-and-goodness-of-fit) | 32 | 0 | 0 | 1 | 31 |
+| [5. Evaluation, comparison and goodness of fit](#5-evaluation-comparison-and-goodness-of-fit) | 32 | 1 | 0 | 3 | 28 |
 | [6. Connectivity and refinement](#6-connectivity-and-refinement) | 8 | 0 | 0 | 0 | 8 |
 | [7. Local and seeded communities](#7-local-and-seeded-communities) | 16 | 0 | 0 | 0 | 16 |
 | [8. Overlapping and multiscale communities](#8-overlapping-and-multiscale-communities) | 18 | 0 | 0 | 0 | 18 |
@@ -46,7 +46,7 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | [14. Temporal and multilayer networks](#14-temporal-and-multilayer-networks) | 20 | 0 | 0 | 0 | 20 |
 | [15. Higher-order networks and hypergraphs](#15-higher-order-networks-and-hypergraphs) | 21 | 0 | 0 | 0 | 21 |
 | [16. Community search](#16-community-search) | 15 | 0 | 0 | 0 | 15 |
-| **All** | **337** | **11** | **0** | **7** | **319** |
+| **All** | **337** | **12** | **0** | **9** | **316** |
 
 <!-- END catalog:summary -->
 
@@ -193,9 +193,9 @@ The starred papers (★) are a shorter route through the field.
 
 ### 5. Evaluation, comparison and goodness of fit
 
-- [ ] Rand (1971), [Objective Criteria for the Evaluation of Clustering Methods](https://doi.org/10.1080/01621459.1971.10482356)
-- [ ] Fowlkes, Mallows (1983), [A Method for Comparing Two Hierarchical Clusterings](https://doi.org/10.1080/01621459.1983.10478008)
-- [ ] ★ Hubert, Arabie (1985), [Comparing partitions](https://doi.org/10.1007/BF01908075)
+- [ ] Rand (1971), [Objective Criteria for the Evaluation of Clustering Methods](https://doi.org/10.1080/01621459.1971.10482356), partly covered by lean4-hubert1985
+- [ ] Fowlkes, Mallows (1983), [A Method for Comparing Two Hierarchical Clusterings](https://doi.org/10.1080/01621459.1983.10478008), partly covered by lean4-hubert1985
+- [x] ★ Hubert, Arabie (1985), [Comparing partitions](https://doi.org/10.1007/BF01908075): [lean4-hubert1985](https://github.com/formal-network-science/lean4-hubert1985)
 - [ ] van Dongen (2000), [Performance criteria for graph clustering and Markov cluster experiments](https://ir.cwi.nl/pub/4461)
 - [ ] Gusfield (2002), [Partition-distance: A problem and class of perfect graphs arising in clustering](https://doi.org/10.1016/s0020-0190(01)00263-0)
 - [ ] Danon, Díaz-Guilera, Duch, Arenas (2005), [Comparing community structure identification](https://doi.org/10.1088/1742-5468/2005/09/p09008), partly covered by lean4-fortunato2007
