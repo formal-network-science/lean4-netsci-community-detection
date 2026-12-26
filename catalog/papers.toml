@@ -116,7 +116,7 @@ url = "https://proceedings.neurips.cc/paper_files/paper/2002/hash/43e4e6a6f341e0
 kind = "theory"
 root = "Kleinberg2002"
 status = "formalized"
-commit = "14480b59da9ee4a0c0e615f717234f4bb22948e8"
+commit = "667844a301485a0cc31bde11210fb0d04ca760cc"
 note = "In Advances in Neural Information Processing Systems 15 (NeurIPS 2002), 463-470."
 
 [[paper]]
@@ -238,7 +238,7 @@ url = "https://doi.org/10.1073/pnas.0605965104"
 kind = "theory"
 root = "Fortunato2007"
 status = "formalized"
-commit = "9ac0f53369bd64a26cc407a3e5b8deab47201d73"
+commit = "55fb7c1c503d4c3d02ed1466c4dc2cf6d7b49a84"
 builds_on = ["newman2004", "radicchi2004", "guimera2004", "danon2005"]
 starred = true
 
@@ -873,7 +873,7 @@ url = "https://doi.org/10.1088/1742-5468/2008/10/P10008"
 kind = "method"
 root = "Louvain"
 status = "formalized"
-commit = "c3c4e3ca54344d798532183136a172e7b161e61e"
+commit = "bc1c5f57064c3f61e35f44b9872649d037237265"
 starred = true
 
 [[paper]]
@@ -963,7 +963,7 @@ url = "https://doi.org/10.1038/s41598-019-41695-z"
 kind = "theory+algorithm"
 root = "Leiden"
 status = "formalized"
-commit = "0c00300354115f77f58438b397aeb5aa6825d890"
+commit = "b81b2c01d50de3dd81d659397be0e42a90276f72"
 starred = true
 
 [[paper]]
@@ -1458,7 +1458,7 @@ url = "https://doi.org/10.1140/epjst/e2010-01179-1"
 kind = "method"
 root = "Rosvall2009"
 status = "formalized"
-commit = "ca9e195ee6d8c03e7e9939b7c37c3eb640ecf813"
+commit = "37662441b14f2ea6f425a91dc82247804d6d4815"
 builds_on = ["delvenne2010"]
 
 [[paper]]
@@ -1620,7 +1620,7 @@ url = "https://doi.org/10.1007/BF01908075"
 kind = "theory"
 root = "Hubert1985"
 status = "formalized"
-commit = "532164dedc07dbc25f93f9e80b4925b8f4f76e1b"
+commit = "8b86458569f752c0522cb06131f71dca4e17c119"
 builds_on = ["fowlkes1983"]
 starred = true
 
@@ -2592,7 +2592,8 @@ url = "https://doi.org/10.1016/0378-8733(83)90021-7"
 kind = "theory"
 root = "Holland1983"
 status = "formalized"
-commit = "aace71463fff74304b82699a2be48ec072d8d802"
+commit = "3036e2cac5520810ec208f1fe95dc97acc1e2ba7"
+builds_on = ["holland1981"]
 starred = true
 
 [[paper]]
@@ -2729,7 +2730,8 @@ url = "https://doi.org/10.1103/PhysRevE.83.016107"
 kind = "theory+method"
 root = "Karrer2011"
 status = "formalized"
-commit = "38f800130377a6dbd4a5bca9bdab9e0c257d70be"
+commit = "49b6db4f07d7e5cf987405ce556b7ab96bc603a2"
+uses = ["lean4-netsci-sbm"]
 starred = true
 
 [[paper]]
@@ -2755,7 +2757,7 @@ url = "https://doi.org/10.1103/PhysRevE.85.056122"
 kind = "theory"
 root = "Peixoto2012"
 status = "formalized"
-commit = "3cc24a9f07591f6a3145a044a63b229dfe99e604"
+commit = "ea3e59cc602ca32596e21b12cf3a4fec7716cd3b"
 builds_on = ["karrer2011", "bickel2009"]
 uses = ["lean4-netsci-sbm"]
 
@@ -3460,7 +3462,7 @@ url = "https://doi.org/10.1103/PhysRevX.4.011047"
 kind = "theory+method"
 root = "Peixoto2014Hierarchical"
 status = "formalized"
-commit = "07664fdbc4c9a03dac8d5cb7708e8127c15d6eb4"
+commit = "a079611e686d2a3f884c3067b62fd0a63b8cc4ed"
 builds_on = ["peixoto2012", "peixoto2013"]
 uses = ["lean4-netsci-sbm"]
 starred = true
@@ -3512,7 +3514,7 @@ url = "https://doi.org/10.1103/PhysRevE.95.012317"
 kind = "theory+method"
 root = "Peixoto2017"
 status = "formalized"
-commit = "6c9929c622af1fd0657b142a5c46c6b49962a249"
+commit = "3746547d0d9900c781d311ded0a9b7cb69bfde0d"
 uses = ["lean4-netsci-sbm"]
 note = "Its microcanonical degree-corrected model generates multigraphs, with self-loops and parallel edges, also when the observed network is simple. arXiv 1610.02703 (2016)."
 starred = true
@@ -3552,7 +3554,7 @@ url = "https://doi.org/10.1103/PhysRevResearch.2.043271"
 kind = "theory+method"
 root = "Zhang2020"
 status = "formalized"
-commit = "f749d84c63e411e7b3e24c82d7afe84363fb1093"
+commit = "e15b801d1f0a123aea4a958d29ed212509ada861"
 builds_on = ["peixoto2017"]
 uses = ["lean4-netsci-sbm"]
 
