@@ -115,8 +115,9 @@ title = "An Impossibility Theorem for Clustering"
 url = "https://proceedings.neurips.cc/paper_files/paper/2002/hash/43e4e6a6f341e00671e123714de019a8-Abstract.html"
 kind = "theory"
 root = "Kleinberg2002"
-status = "todo"
-note = "In Advances in Neural Information Processing Systems 15 (NeurIPS 2002)."
+status = "formalized"
+commit = "1d72bfde59cd44d7064cd813eecf9167e9cefe11"
+note = "In Advances in Neural Information Processing Systems 15 (NeurIPS 2002), 463-470."
 
 [[paper]]
 id = "newman2004"

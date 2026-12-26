@@ -30,7 +30,7 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Objectives and resolution](#1-objectives-and-resolution) | 50 | 1 | 0 | 5 | 44 |
+| [1. Objectives and resolution](#1-objectives-and-resolution) | 50 | 2 | 0 | 5 | 43 |
 | [2. Divisive, greedy and multilevel algorithms](#2-divisive-greedy-and-multilevel-algorithms) | 19 | 2 | 0 | 0 | 17 |
 | [3. Spectral and matrix methods](#3-spectral-and-matrix-methods) | 33 | 0 | 0 | 0 | 33 |
 | [4. Random walks, flow and compression](#4-random-walks-flow-and-compression) | 14 | 1 | 0 | 1 | 12 |
@@ -46,7 +46,7 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | [14. Temporal and multilayer networks](#14-temporal-and-multilayer-networks) | 20 | 0 | 0 | 0 | 20 |
 | [15. Higher-order networks and hypergraphs](#15-higher-order-networks-and-hypergraphs) | 21 | 0 | 0 | 0 | 21 |
 | [16. Community search](#16-community-search) | 15 | 0 | 0 | 0 | 15 |
-| **All** | **337** | **10** | **0** | **7** | **320** |
+| **All** | **337** | **11** | **0** | **7** | **319** |
 
 <!-- END catalog:summary -->
 
@@ -65,7 +65,7 @@ The starred papers (★) are a shorter route through the field.
 
 ### 1. Objectives and resolution
 
-- [ ] Kleinberg (2002), [An Impossibility Theorem for Clustering](https://proceedings.neurips.cc/paper_files/paper/2002/hash/43e4e6a6f341e00671e123714de019a8-Abstract.html)
+- [x] Kleinberg (2002), [An Impossibility Theorem for Clustering](https://proceedings.neurips.cc/paper_files/paper/2002/hash/43e4e6a6f341e00671e123714de019a8-Abstract.html): [lean4-kleinberg2002](https://github.com/formal-network-science/lean4-kleinberg2002)
 - [ ] ★ Newman, Girvan (2004), [Finding and evaluating community structure in networks](https://doi.org/10.1103/PhysRevE.69.026113), partly covered by lean4-fortunato2007
 - [ ] Radicchi et al. (2004), [Defining and identifying communities in networks](https://doi.org/10.1073/pnas.0400054101), partly covered by lean4-fortunato2007
 - [ ] Guimerà, Sales-Pardo, Amaral (2004), [Modularity from fluctuations in random graphs and complex networks](https://doi.org/10.1103/PhysRevE.70.025101), partly covered by lean4-fortunato2007
